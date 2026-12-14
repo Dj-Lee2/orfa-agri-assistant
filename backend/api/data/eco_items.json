@@ -1,0 +1,730 @@
+[
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "111",
+  "item_name": "쌀",
+  "kind_code": "02",
+  "kind_name": "백미",
+  "unit": "4kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "111",
+  "item_name": "쌀",
+  "kind_code": "03",
+  "kind_name": "현미",
+  "unit": "2kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "112",
+  "item_name": "찹쌀",
+  "kind_code": "01",
+  "kind_name": "일반계",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "113",
+  "item_name": "혼합곡",
+  "kind_code": "00",
+  "kind_name": "혼합곡",
+  "unit": "800g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "114",
+  "item_name": "기장",
+  "kind_code": "01",
+  "kind_name": "기장",
+  "unit": "400g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "141",
+  "item_name": "콩",
+  "kind_code": "01",
+  "kind_name": "흰 콩(국산)",
+  "unit": "500g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "151",
+  "item_name": "고구마",
+  "kind_code": "00",
+  "kind_name": "밤",
+  "unit": "800g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "152",
+  "item_name": "감자",
+  "kind_code": "01",
+  "kind_name": "수미(노지)",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "161",
+  "item_name": "귀리",
+  "kind_code": "01",
+  "kind_name": "귀리",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "162",
+  "item_name": "보리",
+  "kind_code": "01",
+  "kind_name": "보리",
+  "unit": "800g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "163",
+  "item_name": "수수",
+  "kind_code": "01",
+  "kind_name": "수수",
+  "unit": "400g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "100",
+  "cat_name": "식량작물",
+  "item_code": "164",
+  "item_name": "율무",
+  "kind_code": "01",
+  "kind_name": "율무",
+  "unit": "400g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "211",
+  "item_name": "배추",
+  "kind_code": "01",
+  "kind_name": "봄",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "212",
+  "item_name": "양배추",
+  "kind_code": "00",
+  "kind_name": "양배추",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "213",
+  "item_name": "시금치",
+  "kind_code": "00",
+  "kind_name": "시금치",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "214",
+  "item_name": "상추",
+  "kind_code": "01",
+  "kind_name": "적",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "214",
+  "item_name": "상추",
+  "kind_code": "02",
+  "kind_name": "청",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "217",
+  "item_name": "연근",
+  "kind_code": "01",
+  "kind_name": "연근",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "218",
+  "item_name": "우엉",
+  "kind_code": "01",
+  "kind_name": "우엉",
+  "unit": "300g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "221",
+  "item_name": "수박",
+  "kind_code": "00",
+  "kind_name": "수박",
+  "unit": "1개",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "222",
+  "item_name": "참외",
+  "kind_code": "00",
+  "kind_name": "참외",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "223",
+  "item_name": "오이",
+  "kind_code": "02",
+  "kind_name": "다다기계통",
+  "unit": "10개",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "224",
+  "item_name": "호박",
+  "kind_code": "01",
+  "kind_name": "애호박",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "224",
+  "item_name": "호박",
+  "kind_code": "03",
+  "kind_name": "단호박",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "225",
+  "item_name": "토마토",
+  "kind_code": "00",
+  "kind_name": "토마토",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "226",
+  "item_name": "딸기",
+  "kind_code": "00",
+  "kind_name": "설향",
+  "unit": "500g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "231",
+  "item_name": "무",
+  "kind_code": "01",
+  "kind_name": "봄",
+  "unit": "800g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "232",
+  "item_name": "당근",
+  "kind_code": "00",
+  "kind_name": "당근",
+  "unit": "500g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "242",
+  "item_name": "풋고추",
+  "kind_code": "00",
+  "kind_name": "풋고추(녹광 등)",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "242",
+  "item_name": "풋고추",
+  "kind_code": "02",
+  "kind_name": "꽈리고추",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "242",
+  "item_name": "풋고추",
+  "kind_code": "03",
+  "kind_name": "청양고추",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "242",
+  "item_name": "풋고추",
+  "kind_code": "04",
+  "kind_name": "오이맛고추",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "245",
+  "item_name": "양파",
+  "kind_code": "00",
+  "kind_name": "양파",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "246",
+  "item_name": "파",
+  "kind_code": "00",
+  "kind_name": "대파",
+  "unit": "300g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "247",
+  "item_name": "생강",
+  "kind_code": "00",
+  "kind_name": "국산",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "251",
+  "item_name": "가지",
+  "kind_code": "00",
+  "kind_name": "가지",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "253",
+  "item_name": "깻잎",
+  "kind_code": "00",
+  "kind_name": "깻잎",
+  "unit": "30g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "254",
+  "item_name": "부추",
+  "kind_code": "00",
+  "kind_name": "부추",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "257",
+  "item_name": "멜론",
+  "kind_code": "00",
+  "kind_name": "멜론",
+  "unit": "1개",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "258",
+  "item_name": "깐마늘(국산)",
+  "kind_code": "01",
+  "kind_name": "깐마늘(국산)",
+  "unit": "600g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "261",
+  "item_name": "브로콜리",
+  "kind_code": "01",
+  "kind_name": "브로콜리",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "262",
+  "item_name": "양상추",
+  "kind_code": "01",
+  "kind_name": "양상추",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "263",
+  "item_name": "청경채",
+  "kind_code": "01",
+  "kind_name": "청경채",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "264",
+  "item_name": "케일",
+  "kind_code": "01",
+  "kind_name": "케일",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "265",
+  "item_name": "콩나물",
+  "kind_code": "01",
+  "kind_name": "콩나물",
+  "unit": "300g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "200",
+  "cat_name": "채소류",
+  "item_code": "422",
+  "item_name": "방울토마토",
+  "kind_code": "01",
+  "kind_name": "방울토마토",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "300",
+  "cat_name": "특용작물",
+  "item_code": "315",
+  "item_name": "느타리버섯",
+  "kind_code": "00",
+  "kind_name": "느타리버섯",
+  "unit": "200g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "300",
+  "cat_name": "특용작물",
+  "item_code": "316",
+  "item_name": "팽이버섯",
+  "kind_code": "00",
+  "kind_name": "팽이버섯",
+  "unit": "150g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "300",
+  "cat_name": "특용작물",
+  "item_code": "317",
+  "item_name": "새송이버섯",
+  "kind_code": "00",
+  "kind_name": "새송이버섯",
+  "unit": "300g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "300",
+  "cat_name": "특용작물",
+  "item_code": "321",
+  "item_name": "양송이버섯",
+  "kind_code": "01",
+  "kind_name": "양송이버섯",
+  "unit": "130g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "300",
+  "cat_name": "특용작물",
+  "item_code": "322",
+  "item_name": "표고버섯",
+  "kind_code": "01",
+  "kind_name": "표고버섯",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "400",
+  "cat_name": "과일류",
+  "item_code": "411",
+  "item_name": "사과",
+  "kind_code": "05",
+  "kind_name": "후지",
+  "unit": "1.5kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "400",
+  "cat_name": "과일류",
+  "item_code": "412",
+  "item_name": "배",
+  "kind_code": "01",
+  "kind_name": "신고",
+  "unit": "300g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "400",
+  "cat_name": "과일류",
+  "item_code": "414",
+  "item_name": "포도",
+  "kind_code": "01",
+  "kind_name": "캠벨얼리",
+  "unit": "1kg",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "400",
+  "cat_name": "과일류",
+  "item_code": "416",
+  "item_name": "단감",
+  "kind_code": "00",
+  "kind_name": "부유",
+  "unit": "500g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ },
+ {
+  "cat_code": "400",
+  "cat_name": "과일류",
+  "item_code": "429",
+  "item_name": "블루베리",
+  "kind_code": "01",
+  "kind_name": "블루베리",
+  "unit": "100g",
+  "grade_codes": [
+   "07",
+   "08"
+  ]
+ }
+]

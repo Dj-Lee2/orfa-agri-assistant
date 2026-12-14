@@ -1,0 +1,30 @@
+# Local data and source documents are backed up outside the image.
+data/
+*.pdf
+*.PDF
+
+# Python caches / virtualenvs
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Node/Vite artifacts
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# Secrets and local env files
+.env
+.env.*
+**/.env
+**/.env.*
+!*.env.example
+!**/*.env.example
+
+# VCS / local agent state
+.git/
+.claude/

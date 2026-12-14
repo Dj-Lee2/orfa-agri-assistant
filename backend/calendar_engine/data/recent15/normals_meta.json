@@ -1,0 +1,53 @@
+{
+  "status": "normals_national",
+  "window": "recent15",
+  "years": 15,
+  "period": "2011-2025",
+  "label": "전국 대표 최근 15년 평년(2011–2025) 단일 곡선",
+  "source": "기상청 지상(ASOS) 관측 기반 전국 8지점 평균 최근 15년 평년(2011–2025)",
+  "source_detail": "1991–2020 전국 곡선과 같은 8개 관측소(수원119·청주131·대전133·전주146·광주156·대구143·진주192·춘천101)의 2011-2025 실측 일 최고·최저기온을 달력일별 평균 후 동일 가중 평균. 윤일은 이웃 달력일 중간값.",
+  "station": null,
+  "resolution": "전국 단일",
+  "built_at": "2026-10-04",
+  "stations": [
+    {
+      "name": "수원",
+      "stn_id": "119"
+    },
+    {
+      "name": "청주",
+      "stn_id": "131"
+    },
+    {
+      "name": "대전",
+      "stn_id": "133"
+    },
+    {
+      "name": "전주",
+      "stn_id": "146"
+    },
+    {
+      "name": "광주",
+      "stn_id": "156"
+    },
+    {
+      "name": "대구",
+      "stn_id": "143"
+    },
+    {
+      "name": "진주",
+      "stn_id": "192"
+    },
+    {
+      "name": "춘천",
+      "stn_id": "101"
+    }
+  ],
+  "comparison_vs_wmo30": {
+    "annual_mean_delta": 0.53,
+    "growing_season_delta": 0.67,
+    "tmax_delta": 0.47,
+    "tmin_delta": 0.58,
+    "meantemp_mad": 0.7
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "normals_national",
+  "label": "전국 대표 평년(1991–2020) 단일 곡선",
+  "period": "1991-2020",
+  "source": "기상청 지상(ASOS) 관측 기반 전국 8지점 평균 평년(1991–2020)",
+  "source_detail": "공공데이터포털 기상청 종관기상관측(ASOS) 일자료 API(AsosDalyInfoService), 전국 농업 대표 8개 관측소(수원119·청주131·대전133·전주146·광주156·대구143·진주192·춘천101)의 실측 일 최고·최저기온(maxTa/minTa)을 달력일별 30년 평균 후 8지점 동일 가중 평균. 나주는 자체 ASOS 관측소가 없어 최근접 중복 지점인 광주로 병합했다. 결측(빈 값)은 해당 지점·달력일 평균에서 제외. 윤일(2/29)은 윤년 8개년만 평균.",
+  "station": null,
+  "resolution": "전국 단일",
+  "built_at": "2026-08-12",
+  "stations": [
+    {
+      "name": "수원",
+      "stn_id": "119",
+      "resolved_name": "수원"
+    },
+    {
+      "name": "청주",
+      "stn_id": "131",
+      "resolved_name": "청주"
+    },
+    {
+      "name": "대전",
+      "stn_id": "133",
+      "resolved_name": "대전"
+    },
+    {
+      "name": "전주",
+      "stn_id": "146",
+      "resolved_name": "전주"
+    },
+    {
+      "name": "광주",
+      "stn_id": "156",
+      "resolved_name": "광주"
+    },
+    {
+      "name": "대구",
+      "stn_id": "143",
+      "resolved_name": "대구"
+    },
+    {
+      "name": "진주",
+      "stn_id": "192",
+      "resolved_name": "진주"
+    },
+    {
+      "name": "춘천",
+      "stn_id": "101",
+      "resolved_name": "춘천"
+    }
+  ],
+  "coverage": {
+    "unit": "지점×달력일 유효 연수(비윤일 365일 기준)",
+    "min": 29,
+    "avg": 30.0,
+    "max": 30,
+    "cells_below_25": 0,
+    "leap_doy60_valid_years_by_station": {
+      "119": 8,
+      "131": 8,
+      "133": 8,
+      "146": 8,
+      "156": 8,
+      "143": 8,
+      "192": 8,
+      "101": 8
+    }
+  },
+  "comparison_vs_era5": {
+    "new_annual_mean": 13.63,
+    "prev_annual_mean": 13.01,
+    "annual_mean_delta": 0.63,
+    "meantemp_mad": 0.66,
+    "tmax_mad": 1.28,
+    "tmin_mad": 0.52,
+    "max_abs_dev": 1.45,
+    "max_abs_dev_signed": 1.45,
+    "max_abs_dev_doy": 123
+  }
+}

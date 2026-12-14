@@ -1,0 +1,2691 @@
+{
+ "meta": {
+  "source": "기상청 중기예보 조회서비스 기온예보구역코드(2025.12) · 농진청 농업기상 기본 관측데이터 V3 관측지점",
+  "regions": 256,
+  "with_agri": 140,
+  "with_mid_ta": 256
+ },
+ "regions": {
+  "서울특별시|종로구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|중구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|용산구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|성동구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|광진구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|동대문구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|중랑구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|성북구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|강북구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|도봉구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|노원구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|은평구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|서대문구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|마포구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|양천구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|강서구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|구로구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|금천구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|영등포구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|동작구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|관악구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|서초구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|강남구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|송파구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "서울특별시|강동구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10101",
+   "mid_ta_name": "서울",
+   "agri": []
+  },
+  "전남광주통합특별시|목포시": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20801",
+   "mid_ta_name": "목포",
+   "agri": []
+  },
+  "전남광주통합특별시|여수시": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20401",
+   "mid_ta_name": "여수",
+   "agri": [
+    {
+     "code": "555130A001",
+     "name": "여수시 주삼동",
+     "soil": false
+    }
+   ]
+  },
+  "전남광주통합특별시|순천시": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20603",
+   "mid_ta_name": "순천",
+   "agri": [
+    {
+     "code": "540814A001",
+     "name": "순천시 주암면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|나주시": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20503",
+   "mid_ta_name": "나주",
+   "agri": [
+    {
+     "code": "520853A003",
+     "name": "나주시 봉황면",
+     "soil": true
+    },
+    {
+     "code": "520892A001",
+     "name": "나주시 공산면",
+     "soil": true
+    },
+    {
+     "code": "520943A002",
+     "name": "나주시 문평면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|광양시": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20402",
+   "mid_ta_name": "광양",
+   "agri": []
+  },
+  "전남광주통합특별시|동구": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20501",
+   "mid_ta_name": "광주",
+   "agri": []
+  },
+  "전남광주통합특별시|서구": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20501",
+   "mid_ta_name": "광주",
+   "agri": []
+  },
+  "전남광주통합특별시|남구": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20501",
+   "mid_ta_name": "광주",
+   "agri": []
+  },
+  "전남광주통합특별시|북구": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20501",
+   "mid_ta_name": "광주",
+   "agri": []
+  },
+  "전남광주통합특별시|광산구": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20501",
+   "mid_ta_name": "광주",
+   "agri": []
+  },
+  "전남광주통합특별시|담양군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20504",
+   "mid_ta_name": "담양",
+   "agri": []
+  },
+  "전남광주통합특별시|곡성군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20602",
+   "mid_ta_name": "곡성",
+   "agri": [
+    {
+     "code": "516821A001",
+     "name": "곡성군 오곡면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|구례군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20601",
+   "mid_ta_name": "구례",
+   "agri": [
+    {
+     "code": "542805A001",
+     "name": "구례군 구례읍",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|고흥군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20403",
+   "mid_ta_name": "고흥",
+   "agri": [
+    {
+     "code": "548912A001",
+     "name": "고흥군 풍양면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|보성군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20404",
+   "mid_ta_name": "보성",
+   "agri": [
+    {
+     "code": "546804B001",
+     "name": "보성군 보성읍",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|화순군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20505",
+   "mid_ta_name": "화순",
+   "agri": [
+    {
+     "code": "519822A001",
+     "name": "화순군 한천면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|장흥군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20304",
+   "mid_ta_name": "장흥",
+   "agri": [
+    {
+     "code": "529805A001",
+     "name": "장흥군 장흥읍",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|강진군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20303",
+   "mid_ta_name": "강진",
+   "agri": [
+    {
+     "code": "059223A001",
+     "name": "강진군 군동면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|해남군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20302",
+   "mid_ta_name": "해남",
+   "agri": [
+    {
+     "code": "536806A001",
+     "name": "해남군 삼산면",
+     "soil": true
+    },
+    {
+     "code": "536824B002",
+     "name": "해남군 옥천면",
+     "soil": false
+    }
+   ]
+  },
+  "전남광주통합특별시|영암군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20802",
+   "mid_ta_name": "영암",
+   "agri": [
+    {
+     "code": "526821A001",
+     "name": "영암군 덕진면",
+     "soil": false
+    }
+   ]
+  },
+  "전남광주통합특별시|무안군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20804",
+   "mid_ta_name": "무안",
+   "agri": [
+    {
+     "code": "534833E001",
+     "name": "무안군 청계면",
+     "soil": true
+    },
+    {
+     "code": "534844A001",
+     "name": "무안군 현경면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|함평군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20101",
+   "mid_ta_name": "함평",
+   "agri": [
+    {
+     "code": "525811A001",
+     "name": "함평군 학교면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|영광군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20102",
+   "mid_ta_name": "영광",
+   "agri": [
+    {
+     "code": "513842A001",
+     "name": "영광군 군서면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|장성군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20502",
+   "mid_ta_name": "장성",
+   "agri": [
+    {
+     "code": "515804A001",
+     "name": "장성군 장성읍",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|완도군": {
+   "mid_land": "11F20000",
+   "mid_ta": "11F20301",
+   "mid_ta_name": "완도",
+   "agri": [
+    {
+     "code": "537807B004",
+     "name": "완도군 완도읍",
+     "soil": false
+    }
+   ]
+  },
+  "전남광주통합특별시|진도군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20201",
+   "mid_ta_name": "진도",
+   "agri": [
+    {
+     "code": "539823A001",
+     "name": "진도군 군내면",
+     "soil": true
+    }
+   ]
+  },
+  "전남광주통합특별시|신안군": {
+   "mid_land": "11F20000",
+   "mid_ta": "21F20803",
+   "mid_ta_name": "신안",
+   "agri": [
+    {
+     "code": "535812A001",
+     "name": "신안군 압해읍",
+     "soil": true
+    }
+   ]
+  },
+  "부산광역시|중구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|서구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|동구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|영도구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|부산진구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|동래구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|남구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|북구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|해운대구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|사하구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|금정구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|강서구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|연제구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|수영구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|사상구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "부산광역시|기장군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20201",
+   "mid_ta_name": "부산",
+   "agri": []
+  },
+  "대구광역시|중구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|동구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|서구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|남구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|북구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|수성구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|달서구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|달성군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10701",
+   "mid_ta_name": "대구",
+   "agri": []
+  },
+  "대구광역시|군위군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10707",
+   "mid_ta_name": "군위",
+   "agri": []
+  },
+  "인천광역시|제물포구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|영종구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|미추홀구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|연수구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|남동구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|부평구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|계양구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|서해구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|검단구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "인천광역시|강화군": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20101",
+   "mid_ta_name": "강화",
+   "agri": []
+  },
+  "인천광역시|옹진군": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20201",
+   "mid_ta_name": "인천",
+   "agri": []
+  },
+  "대전광역시|동구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20401",
+   "mid_ta_name": "대전",
+   "agri": []
+  },
+  "대전광역시|중구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20401",
+   "mid_ta_name": "대전",
+   "agri": []
+  },
+  "대전광역시|서구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20401",
+   "mid_ta_name": "대전",
+   "agri": []
+  },
+  "대전광역시|유성구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20401",
+   "mid_ta_name": "대전",
+   "agri": []
+  },
+  "대전광역시|대덕구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20401",
+   "mid_ta_name": "대전",
+   "agri": []
+  },
+  "울산광역시|중구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20101",
+   "mid_ta_name": "울산",
+   "agri": []
+  },
+  "울산광역시|남구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20101",
+   "mid_ta_name": "울산",
+   "agri": []
+  },
+  "울산광역시|동구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20101",
+   "mid_ta_name": "울산",
+   "agri": []
+  },
+  "울산광역시|북구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20101",
+   "mid_ta_name": "울산",
+   "agri": []
+  },
+  "울산광역시|울주군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20101",
+   "mid_ta_name": "울산",
+   "agri": []
+  },
+  "세종특별자치시|세종특별자치시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20404",
+   "mid_ta_name": "세종",
+   "agri": []
+  },
+  "경기도|수원시장안구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20601",
+   "mid_ta_name": "수원",
+   "agri": [
+    {
+     "code": "441707D001",
+     "name": "수원시 서둔동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|수원시권선구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20601",
+   "mid_ta_name": "수원",
+   "agri": [
+    {
+     "code": "441707D001",
+     "name": "수원시 서둔동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|수원시팔달구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20601",
+   "mid_ta_name": "수원",
+   "agri": [
+    {
+     "code": "441707D001",
+     "name": "수원시 서둔동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|수원시영통구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20601",
+   "mid_ta_name": "수원",
+   "agri": [
+    {
+     "code": "441707D001",
+     "name": "수원시 서둔동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|성남시수정구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20605",
+   "mid_ta_name": "성남",
+   "agri": []
+  },
+  "경기도|성남시중원구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20605",
+   "mid_ta_name": "성남",
+   "agri": []
+  },
+  "경기도|성남시분당구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20605",
+   "mid_ta_name": "성남",
+   "agri": []
+  },
+  "경기도|의정부시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20301",
+   "mid_ta_name": "의정부",
+   "agri": []
+  },
+  "경기도|안양시만안구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20602",
+   "mid_ta_name": "안양",
+   "agri": []
+  },
+  "경기도|안양시동안구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20602",
+   "mid_ta_name": "안양",
+   "agri": []
+  },
+  "경기도|부천시원미구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20204",
+   "mid_ta_name": "부천",
+   "agri": []
+  },
+  "경기도|부천시소사구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20204",
+   "mid_ta_name": "부천",
+   "agri": []
+  },
+  "경기도|부천시오정구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20204",
+   "mid_ta_name": "부천",
+   "agri": []
+  },
+  "경기도|광명시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10103",
+   "mid_ta_name": "광명",
+   "agri": []
+  },
+  "경기도|평택시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20606",
+   "mid_ta_name": "평택",
+   "agri": [
+    {
+     "code": "451873A001",
+     "name": "평택시 오성면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|동두천시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20401",
+   "mid_ta_name": "동두천",
+   "agri": []
+  },
+  "경기도|안산시상록구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20203",
+   "mid_ta_name": "안산",
+   "agri": []
+  },
+  "경기도|안산시단원구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20203",
+   "mid_ta_name": "안산",
+   "agri": []
+  },
+  "경기도|고양시덕양구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20302",
+   "mid_ta_name": "고양",
+   "agri": [
+    {
+     "code": "411801A001",
+     "name": "고양시 구산동",
+     "soil": true
+    },
+    {
+     "code": "412040A002",
+     "name": "고양시 덕양구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|고양시일산동구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20302",
+   "mid_ta_name": "고양",
+   "agri": [
+    {
+     "code": "411801A001",
+     "name": "고양시 구산동",
+     "soil": true
+    },
+    {
+     "code": "412040A002",
+     "name": "고양시 덕양구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|고양시일산서구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20302",
+   "mid_ta_name": "고양",
+   "agri": [
+    {
+     "code": "411801A001",
+     "name": "고양시 구산동",
+     "soil": true
+    },
+    {
+     "code": "412040A002",
+     "name": "고양시 덕양구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|과천시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B10102",
+   "mid_ta_name": "과천",
+   "agri": []
+  },
+  "경기도|구리시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20501",
+   "mid_ta_name": "구리",
+   "agri": []
+  },
+  "경기도|남양주시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20502",
+   "mid_ta_name": "남양주",
+   "agri": [
+    {
+     "code": "472830A001",
+     "name": "남양주 진건읍",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|오산시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20603",
+   "mid_ta_name": "오산",
+   "agri": []
+  },
+  "경기도|시흥시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20202",
+   "mid_ta_name": "시흥",
+   "agri": [
+    {
+     "code": "429843A001",
+     "name": "시흥시 하중동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|군포시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20610",
+   "mid_ta_name": "군포",
+   "agri": []
+  },
+  "경기도|의왕시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20609",
+   "mid_ta_name": "의왕",
+   "agri": []
+  },
+  "경기도|하남시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20504",
+   "mid_ta_name": "하남",
+   "agri": []
+  },
+  "경기도|용인시처인구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20612",
+   "mid_ta_name": "용인",
+   "agri": [
+    {
+     "code": "449872A001",
+     "name": "용인시 처인구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|용인시기흥구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20612",
+   "mid_ta_name": "용인",
+   "agri": [
+    {
+     "code": "449872A001",
+     "name": "용인시 처인구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|용인시수지구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20612",
+   "mid_ta_name": "용인",
+   "agri": [
+    {
+     "code": "449872A001",
+     "name": "용인시 처인구",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|파주시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20305",
+   "mid_ta_name": "파주",
+   "agri": [
+    {
+     "code": "413813A001",
+     "name": "파주시 아동동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|이천시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20701",
+   "mid_ta_name": "이천",
+   "agri": [
+    {
+     "code": "017414F020",
+     "name": "이천시 장호원",
+     "soil": false
+    },
+    {
+     "code": "017421F029",
+     "name": "이천시 진암리",
+     "soil": false
+    },
+    {
+     "code": "467800A001",
+     "name": "이천시 중리동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|안성시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20611",
+   "mid_ta_name": "안성",
+   "agri": [
+    {
+     "code": "456871A001",
+     "name": "안성시 보개면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|김포시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20102",
+   "mid_ta_name": "김포",
+   "agri": [
+    {
+     "code": "415743A001",
+     "name": "김포시 월곶면",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|화성시만세구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20604",
+   "mid_ta_name": "화성",
+   "agri": [
+    {
+     "code": "445891A001",
+     "name": "화성시 장안면",
+     "soil": true
+    },
+    {
+     "code": "018544F032",
+     "name": "화성시 마도면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|화성시효행구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20604",
+   "mid_ta_name": "화성",
+   "agri": [
+    {
+     "code": "445891A001",
+     "name": "화성시 장안면",
+     "soil": true
+    },
+    {
+     "code": "018544F032",
+     "name": "화성시 마도면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|화성시병점구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20604",
+   "mid_ta_name": "화성",
+   "agri": [
+    {
+     "code": "445891A001",
+     "name": "화성시 장안면",
+     "soil": true
+    },
+    {
+     "code": "018544F032",
+     "name": "화성시 마도면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|화성시동탄구": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20604",
+   "mid_ta_name": "화성",
+   "agri": [
+    {
+     "code": "445891A001",
+     "name": "화성시 장안면",
+     "soil": true
+    },
+    {
+     "code": "018544F032",
+     "name": "화성시 마도면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|광주시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20702",
+   "mid_ta_name": "광주",
+   "agri": [
+    {
+     "code": "464030A001",
+     "name": "광주시 목현동",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|양주시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20304",
+   "mid_ta_name": "양주",
+   "agri": [
+    {
+     "code": "482841A001",
+     "name": "양주시 은현면",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|포천시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20403",
+   "mid_ta_name": "포천",
+   "agri": [
+    {
+     "code": "011104F031",
+     "name": "포천시 영북면",
+     "soil": false
+    },
+    {
+     "code": "487915A001",
+     "name": "포천시 신북면",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|여주시": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20703",
+   "mid_ta_name": "여주",
+   "agri": [
+    {
+     "code": "469803A001",
+     "name": "여주시 상거동",
+     "soil": false
+    }
+   ]
+  },
+  "경기도|연천군": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20402",
+   "mid_ta_name": "연천",
+   "agri": [
+    {
+     "code": "486803A001",
+     "name": "연천군 연천읍",
+     "soil": true
+    },
+    {
+     "code": "486831E011",
+     "name": "연천군 신서면",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|가평군": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20404",
+   "mid_ta_name": "가평",
+   "agri": [
+    {
+     "code": "477802A001",
+     "name": "가평군 가평읍",
+     "soil": true
+    }
+   ]
+  },
+  "경기도|양평군": {
+   "mid_land": "11B00000",
+   "mid_ta": "11B20503",
+   "mid_ta_name": "양평",
+   "agri": [
+    {
+     "code": "476801A001",
+     "name": "양평군 양평읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|청주시상당구": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10301",
+   "mid_ta_name": "청주",
+   "agri": [
+    {
+     "code": "363844A001",
+     "name": "청주시 남일면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|청주시서원구": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10301",
+   "mid_ta_name": "청주",
+   "agri": [
+    {
+     "code": "363844A001",
+     "name": "청주시 남일면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|청주시흥덕구": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10301",
+   "mid_ta_name": "청주",
+   "agri": [
+    {
+     "code": "363844A001",
+     "name": "청주시 남일면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|청주시청원구": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10301",
+   "mid_ta_name": "청주",
+   "agri": [
+    {
+     "code": "363844A001",
+     "name": "청주시 남일면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|충주시": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10101",
+   "mid_ta_name": "충주",
+   "agri": [
+    {
+     "code": "380959A001",
+     "name": "충주시 달천동",
+     "soil": true
+    },
+    {
+     "code": "027486F033",
+     "name": "충주시 안림동",
+     "soil": false
+    }
+   ]
+  },
+  "충청북도|제천시": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10201",
+   "mid_ta_name": "제천",
+   "agri": [
+    {
+     "code": "390874A001",
+     "name": "제천시 봉양읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|보은군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10302",
+   "mid_ta_name": "보은",
+   "agri": []
+  },
+  "충청북도|옥천군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10403",
+   "mid_ta_name": "옥천",
+   "agri": [
+    {
+     "code": "373805A001",
+     "name": "옥천군 옥천읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|영동군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10402",
+   "mid_ta_name": "영동",
+   "agri": [
+    {
+     "code": "370853A001",
+     "name": "영동군 심천면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|증평군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10304",
+   "mid_ta_name": "증평",
+   "agri": [
+    {
+     "code": "027926A001",
+     "name": "증평군 증평읍",
+     "soil": false
+    }
+   ]
+  },
+  "충청북도|진천군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10102",
+   "mid_ta_name": "진천",
+   "agri": [
+    {
+     "code": "365803A001",
+     "name": "진천군 진천읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|괴산군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10303",
+   "mid_ta_name": "괴산",
+   "agri": []
+  },
+  "충청북도|음성군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10103",
+   "mid_ta_name": "음성",
+   "agri": [
+    {
+     "code": "269804A001",
+     "name": "음성군 소이면",
+     "soil": true
+    }
+   ]
+  },
+  "충청북도|단양군": {
+   "mid_land": "11C10000",
+   "mid_ta": "11C10202",
+   "mid_ta_name": "단양",
+   "agri": []
+  },
+  "충청남도|천안시동남구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20301",
+   "mid_ta_name": "천안",
+   "agri": [
+    {
+     "code": "031004A002",
+     "name": "천안시 성환읍",
+     "soil": true
+    },
+    {
+     "code": "330846A001",
+     "name": "천안시 목천읍",
+     "soil": true
+    },
+    {
+     "code": "031028F034",
+     "name": "천안시 직산읍",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|천안시서북구": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20301",
+   "mid_ta_name": "천안",
+   "agri": [
+    {
+     "code": "031004A002",
+     "name": "천안시 성환읍",
+     "soil": true
+    },
+    {
+     "code": "330846A001",
+     "name": "천안시 목천읍",
+     "soil": true
+    },
+    {
+     "code": "031028F034",
+     "name": "천안시 직산읍",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|공주시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20402",
+   "mid_ta_name": "공주",
+   "agri": [
+    {
+     "code": "032528A001",
+     "name": "공주시 우성면",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|보령시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20201",
+   "mid_ta_name": "보령",
+   "agri": [
+    {
+     "code": "355831A001",
+     "name": "보령시 주교면",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|아산시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20302",
+   "mid_ta_name": "아산",
+   "agri": [
+    {
+     "code": "336812A001",
+     "name": "아산시 염치읍",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|서산시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20101",
+   "mid_ta_name": "서산",
+   "agri": []
+  },
+  "충청남도|논산시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20602",
+   "mid_ta_name": "논산",
+   "agri": [
+    {
+     "code": "320862A001",
+     "name": "논산시 광석면",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|계룡시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20403",
+   "mid_ta_name": "계룡",
+   "agri": [
+    {
+     "code": "321916A001",
+     "name": "계룡시 두마면",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|당진시": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20103",
+   "mid_ta_name": "당진",
+   "agri": [
+    {
+     "code": "343808A001",
+     "name": "당진시 당진읍",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|금산군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20601",
+   "mid_ta_name": "금산",
+   "agri": [
+    {
+     "code": "312831A001",
+     "name": "금산군 금성면",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|부여군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20501",
+   "mid_ta_name": "부여",
+   "agri": [
+    {
+     "code": "323814A001",
+     "name": "부여군 규암면",
+     "soil": false
+    }
+   ]
+  },
+  "충청남도|서천군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20202",
+   "mid_ta_name": "서천",
+   "agri": []
+  },
+  "충청남도|청양군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20502",
+   "mid_ta_name": "청양",
+   "agri": [
+    {
+     "code": "345802A001",
+     "name": "청양군 청양읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|홍성군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20104",
+   "mid_ta_name": "홍성",
+   "agri": [
+    {
+     "code": "350808A001",
+     "name": "홍성군 홍성읍",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|예산군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20303",
+   "mid_ta_name": "예산",
+   "agri": [
+    {
+     "code": "340861A001",
+     "name": "예산군 신암면",
+     "soil": true
+    }
+   ]
+  },
+  "충청남도|태안군": {
+   "mid_land": "11C20000",
+   "mid_ta": "11C20102",
+   "mid_ta_name": "태안",
+   "agri": [
+    {
+     "code": "357903A001",
+     "name": "태안군 태안읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|포항시남구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10201",
+   "mid_ta_name": "포항",
+   "agri": [
+    {
+     "code": "037506A003",
+     "name": "포항시 죽장면",
+     "soil": true
+    },
+    {
+     "code": "037524A002",
+     "name": "포항시 기북면",
+     "soil": true
+    },
+    {
+     "code": "037947A004",
+     "name": "포항시 장기면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|포항시북구": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10201",
+   "mid_ta_name": "포항",
+   "agri": [
+    {
+     "code": "037506A003",
+     "name": "포항시 죽장면",
+     "soil": true
+    },
+    {
+     "code": "037524A002",
+     "name": "포항시 기북면",
+     "soil": true
+    },
+    {
+     "code": "037947A004",
+     "name": "포항시 장기면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|경주시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10202",
+   "mid_ta_name": "경주",
+   "agri": [
+    {
+     "code": "780950A001",
+     "name": "경주시 용강상리",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|김천시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10601",
+   "mid_ta_name": "김천",
+   "agri": []
+  },
+  "경상북도|안동시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10501",
+   "mid_ta_name": "안동",
+   "agri": [
+    {
+     "code": "036614B005",
+     "name": "안동시 북후면",
+     "soil": true
+    },
+    {
+     "code": "760380A001",
+     "name": "안동시 송천동",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|구미시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10602",
+   "mid_ta_name": "구미",
+   "agri": [
+    {
+     "code": "039102B003",
+     "name": "구미시 옥성면",
+     "soil": true
+    },
+    {
+     "code": "730802A001",
+     "name": "구미시 선산읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|영주시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10401",
+   "mid_ta_name": "영주",
+   "agri": [
+    {
+     "code": "036052B006",
+     "name": "영주시 용산리",
+     "soil": true
+    },
+    {
+     "code": "750873A001",
+     "name": "영주시 안정로",
+     "soil": true
+    },
+    {
+     "code": "036043F024",
+     "name": "영주시 봉현면",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|영천시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10702",
+   "mid_ta_name": "영천",
+   "agri": [
+    {
+     "code": "770270A001",
+     "name": "영천시 오미동",
+     "soil": true
+    },
+    {
+     "code": "038882F017",
+     "name": "영천시 금호읍",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|상주시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10302",
+   "mid_ta_name": "상주",
+   "agri": [
+    {
+     "code": "037268B004",
+     "name": "상주시 공성면",
+     "soil": true
+    },
+    {
+     "code": "741862E001",
+     "name": "상주시 화서면",
+     "soil": true
+    },
+    {
+     "code": "037127A003",
+     "name": "상주시 사벌국면",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|문경시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10301",
+   "mid_ta_name": "문경",
+   "agri": [
+    {
+     "code": "745230A001",
+     "name": "문경시 흥덕동",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|경산시": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10703",
+   "mid_ta_name": "경산",
+   "agri": [
+    {
+     "code": "712851A001",
+     "name": "경산시 자인면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|의성군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10502",
+   "mid_ta_name": "의성",
+   "agri": [
+    {
+     "code": "037322D007",
+     "name": "의성군 옥산면",
+     "soil": true
+    },
+    {
+     "code": "037339B009",
+     "name": "의성군 의성읍",
+     "soil": true
+    },
+    {
+     "code": "769912A001",
+     "name": "의성군 봉양면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|청송군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10503",
+   "mid_ta_name": "청송",
+   "agri": [
+    {
+     "code": "037448F025",
+     "name": "청송군 부남면",
+     "soil": false
+    },
+    {
+     "code": "763803A001",
+     "name": "청송군 청송읍",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|영양군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10403",
+   "mid_ta_name": "영양",
+   "agri": [
+    {
+     "code": "036531B008",
+     "name": "영양군 대천리",
+     "soil": true
+    },
+    {
+     "code": "764803A001",
+     "name": "영양군 영양읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|영덕군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10102",
+   "mid_ta_name": "영덕",
+   "agri": [
+    {
+     "code": "766851E001",
+     "name": "영덕군 병곡면",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|청도군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10704",
+   "mid_ta_name": "청도",
+   "agri": [
+    {
+     "code": "038303A002",
+     "name": "청도군 각북면",
+     "soil": true
+    },
+    {
+     "code": "038315B010",
+     "name": "청도군 이서면",
+     "soil": true
+    },
+    {
+     "code": "714902A001",
+     "name": "청도군 화양읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|고령군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10604",
+   "mid_ta_name": "고령",
+   "agri": []
+  },
+  "경상북도|성주군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10605",
+   "mid_ta_name": "성주",
+   "agri": [
+    {
+     "code": "040054B002",
+     "name": "성주군 대천리",
+     "soil": true
+    },
+    {
+     "code": "719862A001",
+     "name": "성주군 대가면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|칠곡군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10705",
+   "mid_ta_name": "칠곡",
+   "agri": [
+    {
+     "code": "718814A001",
+     "name": "칠곡군 약목면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|예천군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10303",
+   "mid_ta_name": "예천",
+   "agri": [
+    {
+     "code": "757802A001",
+     "name": "예천군 예천읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|봉화군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10402",
+   "mid_ta_name": "봉화",
+   "agri": [
+    {
+     "code": "036229B007",
+     "name": "봉화군 외삼리",
+     "soil": true
+    },
+    {
+     "code": "755851A001",
+     "name": "봉화군 석포면",
+     "soil": true
+    },
+    {
+     "code": "755851A002",
+     "name": "봉화군 봉성면",
+     "soil": false
+    }
+   ]
+  },
+  "경상북도|울진군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10101",
+   "mid_ta_name": "울진",
+   "agri": [
+    {
+     "code": "767862A001",
+     "name": "울진군 매화면",
+     "soil": true
+    }
+   ]
+  },
+  "경상북도|울릉군": {
+   "mid_land": "11H10000",
+   "mid_ta": "11H10101",
+   "mid_ta_name": "울진",
+   "agri": []
+  },
+  "경상남도|창원시의창구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20301",
+   "mid_ta_name": "창원",
+   "agri": [
+    {
+     "code": "051394A001",
+     "name": "창원시 대산면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|창원시성산구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20301",
+   "mid_ta_name": "창원",
+   "agri": [
+    {
+     "code": "051394A001",
+     "name": "창원시 대산면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|창원시마산합포구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20301",
+   "mid_ta_name": "창원",
+   "agri": [
+    {
+     "code": "051394A001",
+     "name": "창원시 대산면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|창원시마산회원구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20301",
+   "mid_ta_name": "창원",
+   "agri": [
+    {
+     "code": "051394A001",
+     "name": "창원시 대산면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|창원시진해구": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20301",
+   "mid_ta_name": "창원",
+   "agri": [
+    {
+     "code": "051394A001",
+     "name": "창원시 대산면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|진주시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20701",
+   "mid_ta_name": "진주",
+   "agri": [
+    {
+     "code": "660985B001",
+     "name": "진주시 초전동",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|통영시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20401",
+   "mid_ta_name": "통영",
+   "agri": [
+    {
+     "code": "650821A001",
+     "name": "통영시 광도면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|사천시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20402",
+   "mid_ta_name": "사천",
+   "agri": [
+    {
+     "code": "052546F018",
+     "name": "사천시 송포동",
+     "soil": false
+    },
+    {
+     "code": "664951A001",
+     "name": "사천시 용현면",
+     "soil": false
+    }
+   ]
+  },
+  "경상남도|김해시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20304",
+   "mid_ta_name": "김해",
+   "agri": [
+    {
+     "code": "621100A001",
+     "name": "김해시 전하동",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|밀양시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20601",
+   "mid_ta_name": "밀양",
+   "agri": [
+    {
+     "code": "050415C005",
+     "name": "밀양시 산내면",
+     "soil": true
+    },
+    {
+     "code": "627911A001",
+     "name": "밀양시 상남면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|거제시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20403",
+   "mid_ta_name": "거제",
+   "agri": []
+  },
+  "경상남도|양산시": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20102",
+   "mid_ta_name": "양산",
+   "agri": []
+  },
+  "경상남도|의령군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20602",
+   "mid_ta_name": "의령",
+   "agri": []
+  },
+  "경상남도|함안군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20603",
+   "mid_ta_name": "함안",
+   "agri": []
+  },
+  "경상남도|창녕군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20604",
+   "mid_ta_name": "창녕",
+   "agri": [
+    {
+     "code": "635821A001",
+     "name": "창녕군 대지면",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|고성군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20404",
+   "mid_ta_name": "고성",
+   "agri": [
+    {
+     "code": "638802A001",
+     "name": "고성군 고성읍",
+     "soil": true
+    }
+   ]
+  },
+  "경상남도|남해군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20405",
+   "mid_ta_name": "남해",
+   "agri": [
+    {
+     "code": "668812F002",
+     "name": "남해군 이동면",
+     "soil": false
+    }
+   ]
+  },
+  "경상남도|하동군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20704",
+   "mid_ta_name": "하동",
+   "agri": [
+    {
+     "code": "052304A001",
+     "name": "하동군 화개면",
+     "soil": false
+    },
+    {
+     "code": "667831A001",
+     "name": "하동군 적량면",
+     "soil": false
+    }
+   ]
+  },
+  "경상남도|산청군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20703",
+   "mid_ta_name": "산청",
+   "agri": []
+  },
+  "경상남도|함양군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20501",
+   "mid_ta_name": "함양",
+   "agri": []
+  },
+  "경상남도|거창군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20502",
+   "mid_ta_name": "거창",
+   "agri": [
+    {
+     "code": "050124D004",
+     "name": "거창군 동변리",
+     "soil": true
+    },
+    {
+     "code": "670807A001",
+     "name": "거창군 거창읍",
+     "soil": true
+    },
+    {
+     "code": "050115F027",
+     "name": "거창군 주상면",
+     "soil": false
+    }
+   ]
+  },
+  "경상남도|합천군": {
+   "mid_land": "11H20000",
+   "mid_ta": "11H20503",
+   "mid_ta_name": "합천",
+   "agri": [
+    {
+     "code": "678806A001",
+     "name": "합천군 용주면",
+     "soil": true
+    }
+   ]
+  },
+  "제주특별자치도|제주시": {
+   "mid_land": "11G00000",
+   "mid_ta": "11G00201",
+   "mid_ta_name": "제주",
+   "agri": [
+    {
+     "code": "063048F003",
+     "name": "제주시 신엄리",
+     "soil": false
+    },
+    {
+     "code": "063190F010",
+     "name": "제주시 금악리",
+     "soil": false
+    },
+    {
+     "code": "063240F009",
+     "name": "제주시 오등동",
+     "soil": false
+    }
+   ]
+  },
+  "제주특별자치도|서귀포시": {
+   "mid_land": "11G00000",
+   "mid_ta": "11G00401",
+   "mid_ta_name": "서귀포",
+   "agri": [
+    {
+     "code": "063501F011",
+     "name": "서귀포 대정읍",
+     "soil": false
+    },
+    {
+     "code": "063527F012",
+     "name": "서귀포 덕수리",
+     "soil": false
+    },
+    {
+     "code": "063532F013",
+     "name": "서귀포 창천리",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|춘천시": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10301",
+   "mid_ta_name": "춘천",
+   "agri": [
+    {
+     "code": "200821A001",
+     "name": "춘천시 신북읍",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|원주시": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10401",
+   "mid_ta_name": "원주",
+   "agri": [
+    {
+     "code": "220844A001",
+     "name": "원주시 흥업면",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|강릉시": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20501",
+   "mid_ta_name": "강릉",
+   "agri": [
+    {
+     "code": "210913E001",
+     "name": "강릉 안반덕이",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|동해시": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20601",
+   "mid_ta_name": "동해",
+   "agri": [
+    {
+     "code": "240813A001",
+     "name": "동해시 북평동",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|태백시": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20301",
+   "mid_ta_name": "태백",
+   "agri": [
+    {
+     "code": "026002D003",
+     "name": "태백시 매봉산",
+     "soil": true
+    },
+    {
+     "code": "235270E001",
+     "name": "태백 귀네미골",
+     "soil": true
+    },
+    {
+     "code": "235802A001",
+     "name": "태백시 황지동",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|속초시": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20401",
+   "mid_ta_name": "속초",
+   "agri": [
+    {
+     "code": "217060A001",
+     "name": "속초시 대포동",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|삼척시": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20602",
+   "mid_ta_name": "삼척",
+   "agri": [
+    {
+     "code": "245825A002",
+     "name": "삼척시 미로면",
+     "soil": true
+    },
+    {
+     "code": "245832A001",
+     "name": "삼척시 근덕면",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|홍천군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10302",
+   "mid_ta_name": "홍천",
+   "agri": [
+    {
+     "code": "250845E001",
+     "name": "홍천군 자운리",
+     "soil": true
+    },
+    {
+     "code": "250802A001",
+     "name": "홍천군 화동리",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|횡성군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10402",
+   "mid_ta_name": "횡성",
+   "agri": [
+    {
+     "code": "225874A001",
+     "name": "횡성군 공근면",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|영월군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10501",
+   "mid_ta_name": "영월",
+   "agri": [
+    {
+     "code": "230802A001",
+     "name": "영월군 영월읍",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|평창군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10503",
+   "mid_ta_name": "평창",
+   "agri": [
+    {
+     "code": "232803A001",
+     "name": "평창군 여만리",
+     "soil": true
+    },
+    {
+     "code": "232815E001",
+     "name": "평창군 운교리",
+     "soil": true
+    },
+    {
+     "code": "232941E001",
+     "name": "평창군 진부면",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|정선군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10502",
+   "mid_ta_name": "정선",
+   "agri": [
+    {
+     "code": "233852A001",
+     "name": "정선군 정선읍",
+     "soil": true
+    },
+    {
+     "code": "026136A003",
+     "name": "정선군 신동읍",
+     "soil": false
+    },
+    {
+     "code": "233852A002",
+     "name": "정선군 임계면",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|철원군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10101",
+   "mid_ta_name": "철원",
+   "agri": [
+    {
+     "code": "269811A001",
+     "name": "철원군 동송읍",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|화천군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10102",
+   "mid_ta_name": "화천",
+   "agri": [
+    {
+     "code": "209802A001",
+     "name": "화천군 화천읍",
+     "soil": false
+    }
+   ]
+  },
+  "강원특별자치도|양구군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10202",
+   "mid_ta_name": "양구",
+   "agri": [
+    {
+     "code": "255840A001",
+     "name": "양구군 만대리",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|인제군": {
+   "mid_land": "11D10000",
+   "mid_ta": "11D10201",
+   "mid_ta_name": "인제",
+   "agri": [
+    {
+     "code": "252805A001",
+     "name": "인제군 인제읍",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|고성군": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20402",
+   "mid_ta_name": "고성",
+   "agri": [
+    {
+     "code": "638802A001",
+     "name": "고성군 고성읍",
+     "soil": true
+    }
+   ]
+  },
+  "강원특별자치도|양양군": {
+   "mid_land": "11D20000",
+   "mid_ta": "11D20403",
+   "mid_ta_name": "양양",
+   "agri": [
+    {
+     "code": "215821A001",
+     "name": "양양군 양양읍",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|전주시완산구": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10201",
+   "mid_ta_name": "전주",
+   "agri": []
+  },
+  "전북특별자치도|전주시덕진구": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10201",
+   "mid_ta_name": "전주",
+   "agri": []
+  },
+  "전북특별자치도|군산시": {
+   "mid_land": "11F10000",
+   "mid_ta": "21F10501",
+   "mid_ta_name": "군산",
+   "agri": [
+    {
+     "code": "054065A001",
+     "name": "군산시 개정면",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|익산시": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10202",
+   "mid_ta_name": "익산",
+   "agri": [
+    {
+     "code": "570802A001",
+     "name": "익산시 함열읍",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|정읍시": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10203",
+   "mid_ta_name": "정읍",
+   "agri": [
+    {
+     "code": "580813A001",
+     "name": "정읍시 정우면",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|남원시": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10401",
+   "mid_ta_name": "남원",
+   "agri": [
+    {
+     "code": "590823A001",
+     "name": "남원시 이백면",
+     "soil": true
+    },
+    {
+     "code": "590834E001",
+     "name": "남원시 운봉읍",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|김제시": {
+   "mid_land": "11F10000",
+   "mid_ta": "21F10502",
+   "mid_ta_name": "김제",
+   "agri": [
+    {
+     "code": "576040A001",
+     "name": "김제시 부량면",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|완주군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10204",
+   "mid_ta_name": "완주",
+   "agri": [
+    {
+     "code": "323891D002",
+     "name": "완주군 이서면",
+     "soil": true
+    },
+    {
+     "code": "565862A001",
+     "name": "완주군 고산면",
+     "soil": true
+    },
+    {
+     "code": "055365F016",
+     "name": "완주군 반교리",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|진안군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10303",
+   "mid_ta_name": "진안",
+   "agri": [
+    {
+     "code": "567801A002",
+     "name": "진안군 진안읍",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|무주군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10302",
+   "mid_ta_name": "무주",
+   "agri": [
+    {
+     "code": "588802A001",
+     "name": "무주군 무주읍",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|장수군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10301",
+   "mid_ta_name": "장수",
+   "agri": [
+    {
+     "code": "597803A001",
+     "name": "장수군 장수읍",
+     "soil": true
+    },
+    {
+     "code": "055640F028",
+     "name": "장수군 개정리",
+     "soil": false
+    }
+   ]
+  },
+  "전북특별자치도|임실군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10402",
+   "mid_ta_name": "임실",
+   "agri": [
+    {
+     "code": "566822A001",
+     "name": "임실군 신평면",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|순창군": {
+   "mid_land": "11F10000",
+   "mid_ta": "11F10403",
+   "mid_ta_name": "순창",
+   "agri": [
+    {
+     "code": "595870A001",
+     "name": "순창군 구림면",
+     "soil": true
+    }
+   ]
+  },
+  "전북특별자치도|고창군": {
+   "mid_land": "11F10000",
+   "mid_ta": "21F10601",
+   "mid_ta_name": "고창",
+   "agri": []
+  },
+  "전북특별자치도|부안군": {
+   "mid_land": "11F10000",
+   "mid_ta": "21F10602",
+   "mid_ta_name": "부안",
+   "agri": [
+    {
+     "code": "579824E001",
+     "name": "부안군 계화면",
+     "soil": true
+    }
+   ]
+  }
+ }
+}

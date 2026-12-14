@@ -1,0 +1,2306 @@
+{
+  "1111000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 0.0,
+    "sido": "서울특별시",
+    "sigungu": "종로구",
+    "nx": 60.0,
+    "ny": 127.0
+  },
+  "1114000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 0.0,
+    "sido": "서울특별시",
+    "sigungu": "중구",
+    "nx": 60.0,
+    "ny": 127.0
+  },
+  "1117000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "용산구",
+    "nx": 60.0,
+    "ny": 126.0
+  },
+  "1120000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "성동구",
+    "nx": 61.0,
+    "ny": 127.0
+  },
+  "1121500000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "광진구",
+    "nx": 62.0,
+    "ny": 126.0
+  },
+  "1123000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "동대문구",
+    "nx": 61.0,
+    "ny": 127.0
+  },
+  "1126000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "중랑구",
+    "nx": 62.0,
+    "ny": 128.0
+  },
+  "1129000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "성북구",
+    "nx": 61.0,
+    "ny": 127.0
+  },
+  "1130500000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 7.1,
+    "sido": "서울특별시",
+    "sigungu": "강북구",
+    "nx": 61.0,
+    "ny": 128.0
+  },
+  "1132000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "도봉구",
+    "nx": 61.0,
+    "ny": 129.0
+  },
+  "1135000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "노원구",
+    "nx": 61.0,
+    "ny": 129.0
+  },
+  "1138000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "은평구",
+    "nx": 59.0,
+    "ny": 127.0
+  },
+  "1141000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "서대문구",
+    "nx": 59.0,
+    "ny": 127.0
+  },
+  "1144000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 5.0,
+    "sido": "서울특별시",
+    "sigungu": "마포구",
+    "nx": 59.0,
+    "ny": 127.0
+  },
+  "1147000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "양천구",
+    "nx": 58.0,
+    "ny": 126.0
+  },
+  "1150000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "강서구",
+    "nx": 58.0,
+    "ny": 126.0
+  },
+  "1153000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 14.1,
+    "sido": "서울특별시",
+    "sigungu": "구로구",
+    "nx": 58.0,
+    "ny": 125.0
+  },
+  "1154500000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 15.8,
+    "sido": "서울특별시",
+    "sigungu": "금천구",
+    "nx": 59.0,
+    "ny": 124.0
+  },
+  "1156000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "영등포구",
+    "nx": 58.0,
+    "ny": 126.0
+  },
+  "1159000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "동작구",
+    "nx": 59.0,
+    "ny": 125.0
+  },
+  "1162000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "관악구",
+    "nx": 59.0,
+    "ny": 125.0
+  },
+  "1165000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "서초구",
+    "nx": 61.0,
+    "ny": 125.0
+  },
+  "1168000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 7.1,
+    "sido": "서울특별시",
+    "sigungu": "강남구",
+    "nx": 61.0,
+    "ny": 126.0
+  },
+  "1171000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "송파구",
+    "nx": 62.0,
+    "ny": 126.0
+  },
+  "1174000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 11.2,
+    "sido": "서울특별시",
+    "sigungu": "강동구",
+    "nx": 62.0,
+    "ny": 126.0
+  },
+  "1211000000": {
+    "stn_id": "165",
+    "station_name": "목포",
+    "distance_km": 0.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "목포시",
+    "nx": 50.0,
+    "ny": 67.0
+  },
+  "1213000000": {
+    "stn_id": "168",
+    "station_name": "여수",
+    "distance_km": 7.1,
+    "sido": "전남광주통합특별시",
+    "sigungu": "여수시",
+    "nx": 73.0,
+    "ny": 66.0
+  },
+  "1215000000": {
+    "stn_id": "266",
+    "station_name": "광양시",
+    "distance_km": 15.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "순천시",
+    "nx": 70.0,
+    "ny": 70.0
+  },
+  "1217000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 25.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "나주시",
+    "nx": 56.0,
+    "ny": 71.0
+  },
+  "1219000000": {
+    "stn_id": "266",
+    "station_name": "광양시",
+    "distance_km": 0.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "광양시",
+    "nx": 73.0,
+    "ny": 70.0
+  },
+  "1221000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 7.1,
+    "sido": "전남광주통합특별시",
+    "sigungu": "동구",
+    "nx": 60.0,
+    "ny": 74.0
+  },
+  "1224000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 5.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "서구",
+    "nx": 59.0,
+    "ny": 74.0
+  },
+  "1227000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 10.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "남구",
+    "nx": 59.0,
+    "ny": 73.0
+  },
+  "1230000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 0.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "북구",
+    "nx": 59.0,
+    "ny": 75.0
+  },
+  "1233000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 11.2,
+    "sido": "전남광주통합특별시",
+    "sigungu": "광산구",
+    "nx": 57.0,
+    "ny": 74.0
+  },
+  "1271000000": {
+    "stn_id": "254",
+    "station_name": "순창군",
+    "distance_km": 11.2,
+    "sido": "전남광주통합특별시",
+    "sigungu": "담양군",
+    "nx": 61.0,
+    "ny": 78.0
+  },
+  "1272000000": {
+    "stn_id": "247",
+    "station_name": "남원",
+    "distance_km": 18.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "곡성군",
+    "nx": 66.0,
+    "ny": 77.0
+  },
+  "1273000000": {
+    "stn_id": "174",
+    "station_name": "순천",
+    "distance_km": 22.4,
+    "sido": "전남광주통합특별시",
+    "sigungu": "구례군",
+    "nx": 69.0,
+    "ny": 75.0
+  },
+  "1274000000": {
+    "stn_id": "262",
+    "station_name": "고흥",
+    "distance_km": 5.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "고흥군",
+    "nx": 66.0,
+    "ny": 62.0
+  },
+  "1275000000": {
+    "stn_id": "260",
+    "station_name": "장흥",
+    "distance_km": 14.1,
+    "sido": "전남광주통합특별시",
+    "sigungu": "보성군",
+    "nx": 62.0,
+    "ny": 66.0
+  },
+  "1276000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 18.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "화순군",
+    "nx": 61.0,
+    "ny": 72.0
+  },
+  "1277000000": {
+    "stn_id": "260",
+    "station_name": "장흥",
+    "distance_km": 5.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "장흥군",
+    "nx": 59.0,
+    "ny": 64.0
+  },
+  "1278000000": {
+    "stn_id": "259",
+    "station_name": "강진군",
+    "distance_km": 0.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "강진군",
+    "nx": 57.0,
+    "ny": 63.0
+  },
+  "1279000000": {
+    "stn_id": "261",
+    "station_name": "해남",
+    "distance_km": 5.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "해남군",
+    "nx": 54.0,
+    "ny": 61.0
+  },
+  "1280000000": {
+    "stn_id": "259",
+    "station_name": "강진군",
+    "distance_km": 15.8,
+    "sido": "전남광주통합특별시",
+    "sigungu": "영암군",
+    "nx": 56.0,
+    "ny": 66.0
+  },
+  "1281000000": {
+    "stn_id": "165",
+    "station_name": "목포",
+    "distance_km": 22.4,
+    "sido": "전남광주통합특별시",
+    "sigungu": "무안군",
+    "nx": 52.0,
+    "ny": 71.0
+  },
+  "1282000000": {
+    "stn_id": "252",
+    "station_name": "영광군",
+    "distance_km": 25.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "함평군",
+    "nx": 52.0,
+    "ny": 72.0
+  },
+  "1283000000": {
+    "stn_id": "252",
+    "station_name": "영광군",
+    "distance_km": 0.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "영광군",
+    "nx": 52.0,
+    "ny": 77.0
+  },
+  "1284000000": {
+    "stn_id": "156",
+    "station_name": "광주",
+    "distance_km": 14.1,
+    "sido": "전남광주통합특별시",
+    "sigungu": "장성군",
+    "nx": 57.0,
+    "ny": 77.0
+  },
+  "1285000000": {
+    "stn_id": "170",
+    "station_name": "완도",
+    "distance_km": 11.2,
+    "sido": "전남광주통합특별시",
+    "sigungu": "완도군",
+    "nx": 57.0,
+    "ny": 56.0
+  },
+  "1286000000": {
+    "stn_id": "261",
+    "station_name": "해남",
+    "distance_km": 26.9,
+    "sido": "전남광주통합특별시",
+    "sigungu": "진도군",
+    "nx": 48.0,
+    "ny": 59.0
+  },
+  "1287000000": {
+    "stn_id": "165",
+    "station_name": "목포",
+    "distance_km": 5.0,
+    "sido": "전남광주통합특별시",
+    "sigungu": "신안군",
+    "nx": 50.0,
+    "ny": 66.0
+  },
+  "2611000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 0.0,
+    "sido": "부산광역시",
+    "sigungu": "중구",
+    "nx": 97.0,
+    "ny": 74.0
+  },
+  "2614000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 0.0,
+    "sido": "부산광역시",
+    "sigungu": "서구",
+    "nx": 97.0,
+    "ny": 74.0
+  },
+  "2617000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "동구",
+    "nx": 98.0,
+    "ny": 75.0
+  },
+  "2620000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 5.0,
+    "sido": "부산광역시",
+    "sigungu": "영도구",
+    "nx": 98.0,
+    "ny": 74.0
+  },
+  "2623000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 5.0,
+    "sido": "부산광역시",
+    "sigungu": "부산진구",
+    "nx": 97.0,
+    "ny": 75.0
+  },
+  "2626000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 11.2,
+    "sido": "부산광역시",
+    "sigungu": "동래구",
+    "nx": 98.0,
+    "ny": 76.0
+  },
+  "2629000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "남구",
+    "nx": 98.0,
+    "ny": 75.0
+  },
+  "2632000000": {
+    "stn_id": "253",
+    "station_name": "김해시",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "북구",
+    "nx": 96.0,
+    "ny": 76.0
+  },
+  "2635000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 11.2,
+    "sido": "부산광역시",
+    "sigungu": "해운대구",
+    "nx": 99.0,
+    "ny": 75.0
+  },
+  "2638000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 5.0,
+    "sido": "부산광역시",
+    "sigungu": "사하구",
+    "nx": 96.0,
+    "ny": 74.0
+  },
+  "2641000000": {
+    "stn_id": "257",
+    "station_name": "양산시",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "금정구",
+    "nx": 98.0,
+    "ny": 77.0
+  },
+  "2644000000": {
+    "stn_id": "253",
+    "station_name": "김해시",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "강서구",
+    "nx": 96.0,
+    "ny": 76.0
+  },
+  "2647000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 11.2,
+    "sido": "부산광역시",
+    "sigungu": "연제구",
+    "nx": 98.0,
+    "ny": 76.0
+  },
+  "2650000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 11.2,
+    "sido": "부산광역시",
+    "sigungu": "수영구",
+    "nx": 99.0,
+    "ny": 75.0
+  },
+  "2653000000": {
+    "stn_id": "159",
+    "station_name": "부산",
+    "distance_km": 7.1,
+    "sido": "부산광역시",
+    "sigungu": "사상구",
+    "nx": 96.0,
+    "ny": 75.0
+  },
+  "2671000000": {
+    "stn_id": "257",
+    "station_name": "양산시",
+    "distance_km": 15.8,
+    "sido": "부산광역시",
+    "sigungu": "기장군",
+    "nx": 100.0,
+    "ny": 77.0
+  },
+  "2711000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 7.1,
+    "sido": "대구광역시",
+    "sigungu": "중구",
+    "nx": 89.0,
+    "ny": 90.0
+  },
+  "2714000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 0.0,
+    "sido": "대구광역시",
+    "sigungu": "동구",
+    "nx": 90.0,
+    "ny": 91.0
+  },
+  "2717000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 11.2,
+    "sido": "대구광역시",
+    "sigungu": "서구",
+    "nx": 88.0,
+    "ny": 90.0
+  },
+  "2720000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 7.1,
+    "sido": "대구광역시",
+    "sigungu": "남구",
+    "nx": 89.0,
+    "ny": 90.0
+  },
+  "2723000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 5.0,
+    "sido": "대구광역시",
+    "sigungu": "북구",
+    "nx": 89.0,
+    "ny": 91.0
+  },
+  "2726000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 7.1,
+    "sido": "대구광역시",
+    "sigungu": "수성구",
+    "nx": 89.0,
+    "ny": 90.0
+  },
+  "2729000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 11.2,
+    "sido": "대구광역시",
+    "sigungu": "달서구",
+    "nx": 88.0,
+    "ny": 90.0
+  },
+  "2771000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 25.0,
+    "sido": "대구광역시",
+    "sigungu": "달성군",
+    "nx": 86.0,
+    "ny": 88.0
+  },
+  "2772000000": {
+    "stn_id": "278",
+    "station_name": "의성",
+    "distance_km": 14.1,
+    "sido": "대구광역시",
+    "sigungu": "군위군",
+    "nx": 88.0,
+    "ny": 99.0
+  },
+  "2812500000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 0.0,
+    "sido": "인천광역시",
+    "sigungu": "제물포구",
+    "nx": 54.0,
+    "ny": 125.0
+  },
+  "2815500000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 5.0,
+    "sido": "인천광역시",
+    "sigungu": "영종구",
+    "nx": 53.0,
+    "ny": 125.0
+  },
+  "2817700000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 5.0,
+    "sido": "인천광역시",
+    "sigungu": "미추홀구",
+    "nx": 54.0,
+    "ny": 124.0
+  },
+  "2818500000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 11.2,
+    "sido": "인천광역시",
+    "sigungu": "연수구",
+    "nx": 55.0,
+    "ny": 123.0
+  },
+  "2820000000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 11.2,
+    "sido": "인천광역시",
+    "sigungu": "남동구",
+    "nx": 56.0,
+    "ny": 124.0
+  },
+  "2823700000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 5.0,
+    "sido": "인천광역시",
+    "sigungu": "부평구",
+    "nx": 55.0,
+    "ny": 125.0
+  },
+  "2824500000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 11.2,
+    "sido": "인천광역시",
+    "sigungu": "계양구",
+    "nx": 56.0,
+    "ny": 126.0
+  },
+  "2827500000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 7.1,
+    "sido": "인천광역시",
+    "sigungu": "서해구",
+    "nx": 55.0,
+    "ny": 126.0
+  },
+  "2829000000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 11.2,
+    "sido": "인천광역시",
+    "sigungu": "검단구",
+    "nx": 55.0,
+    "ny": 127.0
+  },
+  "2871000000": {
+    "stn_id": "201",
+    "station_name": "강화",
+    "distance_km": 0.0,
+    "sido": "인천광역시",
+    "sigungu": "강화군",
+    "nx": 51.0,
+    "ny": 130.0
+  },
+  "2872000000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 5.0,
+    "sido": "인천광역시",
+    "sigungu": "옹진군",
+    "nx": 54.0,
+    "ny": 124.0
+  },
+  "3011000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 7.1,
+    "sido": "대전광역시",
+    "sigungu": "동구",
+    "nx": 68.0,
+    "ny": 100.0
+  },
+  "3014000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 7.1,
+    "sido": "대전광역시",
+    "sigungu": "중구",
+    "nx": 68.0,
+    "ny": 100.0
+  },
+  "3017000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 5.0,
+    "sido": "대전광역시",
+    "sigungu": "서구",
+    "nx": 67.0,
+    "ny": 100.0
+  },
+  "3020000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 0.0,
+    "sido": "대전광역시",
+    "sigungu": "유성구",
+    "nx": 67.0,
+    "ny": 101.0
+  },
+  "3023000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 7.1,
+    "sido": "대전광역시",
+    "sigungu": "대덕구",
+    "nx": 68.0,
+    "ny": 100.0
+  },
+  "3111000000": {
+    "stn_id": "152",
+    "station_name": "울산",
+    "distance_km": 5.0,
+    "sido": "울산광역시",
+    "sigungu": "중구",
+    "nx": 102.0,
+    "ny": 84.0
+  },
+  "3114000000": {
+    "stn_id": "152",
+    "station_name": "울산",
+    "distance_km": 5.0,
+    "sido": "울산광역시",
+    "sigungu": "남구",
+    "nx": 102.0,
+    "ny": 84.0
+  },
+  "3117000000": {
+    "stn_id": "152",
+    "station_name": "울산",
+    "distance_km": 14.1,
+    "sido": "울산광역시",
+    "sigungu": "동구",
+    "nx": 104.0,
+    "ny": 83.0
+  },
+  "3120000000": {
+    "stn_id": "152",
+    "station_name": "울산",
+    "distance_km": 5.0,
+    "sido": "울산광역시",
+    "sigungu": "북구",
+    "nx": 103.0,
+    "ny": 85.0
+  },
+  "3171000000": {
+    "stn_id": "152",
+    "station_name": "울산",
+    "distance_km": 7.1,
+    "sido": "울산광역시",
+    "sigungu": "울주군",
+    "nx": 101.0,
+    "ny": 84.0
+  },
+  "3611000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 11.2,
+    "sido": "세종특별자치시",
+    "sigungu": "세종특별자치시",
+    "nx": 66.0,
+    "ny": 103.0
+  },
+  "4111100000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 5.0,
+    "sido": "경기도",
+    "sigungu": "수원시 장안구",
+    "nx": 60.0,
+    "ny": 121.0
+  },
+  "4111300000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 0.0,
+    "sido": "경기도",
+    "sigungu": "수원시 권선구",
+    "nx": 60.0,
+    "ny": 120.0
+  },
+  "4111500000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 7.1,
+    "sido": "경기도",
+    "sigungu": "수원시 팔달구",
+    "nx": 61.0,
+    "ny": 121.0
+  },
+  "4111700000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 5.0,
+    "sido": "경기도",
+    "sigungu": "수원시 영통구",
+    "nx": 61.0,
+    "ny": 120.0
+  },
+  "4113100000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 21.2,
+    "sido": "경기도",
+    "sigungu": "성남시 수정구",
+    "nx": 63.0,
+    "ny": 124.0
+  },
+  "4113300000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 21.2,
+    "sido": "경기도",
+    "sigungu": "성남시 중원구",
+    "nx": 63.0,
+    "ny": 124.0
+  },
+  "4113500000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 18.0,
+    "sido": "경기도",
+    "sigungu": "성남시 분당구",
+    "nx": 62.0,
+    "ny": 123.0
+  },
+  "4115000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "의정부시",
+    "nx": 61.0,
+    "ny": 130.0
+  },
+  "4117100000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "안양시 만안구",
+    "nx": 59.0,
+    "ny": 123.0
+  },
+  "4117300000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "안양시 동안구",
+    "nx": 59.0,
+    "ny": 123.0
+  },
+  "4119200000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "부천시 원미구",
+    "nx": 57.0,
+    "ny": 125.0
+  },
+  "4119400000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "부천시 소사구",
+    "nx": 57.0,
+    "ny": 125.0
+  },
+  "4119600000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "부천시 오정구",
+    "nx": 57.0,
+    "ny": 126.0
+  },
+  "4121000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 14.1,
+    "sido": "경기도",
+    "sigungu": "광명시",
+    "nx": 58.0,
+    "ny": 125.0
+  },
+  "4122000000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 31.6,
+    "sido": "경기도",
+    "sigungu": "평택시",
+    "nx": 62.0,
+    "ny": 114.0
+  },
+  "4125000000": {
+    "stn_id": "98",
+    "station_name": "동두천",
+    "distance_km": 0.0,
+    "sido": "경기도",
+    "sigungu": "동두천시",
+    "nx": 61.0,
+    "ny": 134.0
+  },
+  "4127100000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 11.2,
+    "sido": "경기도",
+    "sigungu": "안산시 상록구",
+    "nx": 58.0,
+    "ny": 121.0
+  },
+  "4127300000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "안산시 단원구",
+    "nx": 57.0,
+    "ny": 121.0
+  },
+  "4128100000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "고양시 덕양구",
+    "nx": 57.0,
+    "ny": 128.0
+  },
+  "4128500000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 22.4,
+    "sido": "경기도",
+    "sigungu": "고양시 일산동구",
+    "nx": 56.0,
+    "ny": 129.0
+  },
+  "4128700000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 22.4,
+    "sido": "경기도",
+    "sigungu": "고양시 일산서구",
+    "nx": 56.0,
+    "ny": 129.0
+  },
+  "4129000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "과천시",
+    "nx": 60.0,
+    "ny": 124.0
+  },
+  "4131000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 10.0,
+    "sido": "경기도",
+    "sigungu": "구리시",
+    "nx": 62.0,
+    "ny": 127.0
+  },
+  "4136000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 20.6,
+    "sido": "경기도",
+    "sigungu": "남양주시",
+    "nx": 64.0,
+    "ny": 128.0
+  },
+  "4137000000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 14.1,
+    "sido": "경기도",
+    "sigungu": "오산시",
+    "nx": 62.0,
+    "ny": 118.0
+  },
+  "4139000000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 18.0,
+    "sido": "경기도",
+    "sigungu": "시흥시",
+    "nx": 57.0,
+    "ny": 123.0
+  },
+  "4141000000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 11.2,
+    "sido": "경기도",
+    "sigungu": "군포시",
+    "nx": 59.0,
+    "ny": 122.0
+  },
+  "4143000000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 10.0,
+    "sido": "경기도",
+    "sigungu": "의왕시",
+    "nx": 60.0,
+    "ny": 122.0
+  },
+  "4145000000": {
+    "stn_id": "108",
+    "station_name": "서울",
+    "distance_km": 20.6,
+    "sido": "경기도",
+    "sigungu": "하남시",
+    "nx": 64.0,
+    "ny": 126.0
+  },
+  "4146100000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 20.6,
+    "sido": "경기도",
+    "sigungu": "용인시 처인구",
+    "nx": 64.0,
+    "ny": 119.0
+  },
+  "4146300000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 10.0,
+    "sido": "경기도",
+    "sigungu": "용인시 기흥구",
+    "nx": 62.0,
+    "ny": 120.0
+  },
+  "4146500000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 11.2,
+    "sido": "경기도",
+    "sigungu": "용인시 수지구",
+    "nx": 62.0,
+    "ny": 121.0
+  },
+  "4148000000": {
+    "stn_id": "99",
+    "station_name": "파주",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "파주시",
+    "nx": 56.0,
+    "ny": 131.0
+  },
+  "4150000000": {
+    "stn_id": "203",
+    "station_name": "이천",
+    "distance_km": 7.1,
+    "sido": "경기도",
+    "sigungu": "이천시",
+    "nx": 68.0,
+    "ny": 121.0
+  },
+  "4155000000": {
+    "stn_id": "232",
+    "station_name": "천안",
+    "distance_km": 30.4,
+    "sido": "경기도",
+    "sigungu": "안성시",
+    "nx": 65.0,
+    "ny": 115.0
+  },
+  "4157000000": {
+    "stn_id": "112",
+    "station_name": "인천",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "김포시",
+    "nx": 55.0,
+    "ny": 128.0
+  },
+  "4159100000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 15.8,
+    "sido": "경기도",
+    "sigungu": "화성시 만세구",
+    "nx": 59.0,
+    "ny": 117.0
+  },
+  "4159300000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 5.0,
+    "sido": "경기도",
+    "sigungu": "화성시 효행구",
+    "nx": 60.0,
+    "ny": 119.0
+  },
+  "4159500000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 7.1,
+    "sido": "경기도",
+    "sigungu": "화성시 병점구",
+    "nx": 61.0,
+    "ny": 119.0
+  },
+  "4159700000": {
+    "stn_id": "119",
+    "station_name": "수원",
+    "distance_km": 11.2,
+    "sido": "경기도",
+    "sigungu": "화성시 동탄구",
+    "nx": 62.0,
+    "ny": 119.0
+  },
+  "4161000000": {
+    "stn_id": "202",
+    "station_name": "양평",
+    "distance_km": 22.4,
+    "sido": "경기도",
+    "sigungu": "광주시",
+    "nx": 65.0,
+    "ny": 123.0
+  },
+  "4163000000": {
+    "stn_id": "98",
+    "station_name": "동두천",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "양주시",
+    "nx": 61.0,
+    "ny": 131.0
+  },
+  "4165000000": {
+    "stn_id": "98",
+    "station_name": "동두천",
+    "distance_km": 15.0,
+    "sido": "경기도",
+    "sigungu": "포천시",
+    "nx": 64.0,
+    "ny": 134.0
+  },
+  "4167000000": {
+    "stn_id": "203",
+    "station_name": "이천",
+    "distance_km": 11.2,
+    "sido": "경기도",
+    "sigungu": "여주시",
+    "nx": 71.0,
+    "ny": 121.0
+  },
+  "4180000000": {
+    "stn_id": "98",
+    "station_name": "동두천",
+    "distance_km": 20.0,
+    "sido": "경기도",
+    "sigungu": "연천군",
+    "nx": 61.0,
+    "ny": 138.0
+  },
+  "4182000000": {
+    "stn_id": "101",
+    "station_name": "춘천",
+    "distance_km": 20.6,
+    "sido": "경기도",
+    "sigungu": "가평군",
+    "nx": 69.0,
+    "ny": 133.0
+  },
+  "4183000000": {
+    "stn_id": "202",
+    "station_name": "양평",
+    "distance_km": 0.0,
+    "sido": "경기도",
+    "sigungu": "양평군",
+    "nx": 69.0,
+    "ny": 125.0
+  },
+  "4311100000": {
+    "stn_id": "131",
+    "station_name": "청주",
+    "distance_km": 7.1,
+    "sido": "충청북도",
+    "sigungu": "청주시 상당구",
+    "nx": 69.0,
+    "ny": 106.0
+  },
+  "4311200000": {
+    "stn_id": "131",
+    "station_name": "청주",
+    "distance_km": 5.0,
+    "sido": "충청북도",
+    "sigungu": "청주시 서원구",
+    "nx": 69.0,
+    "ny": 107.0
+  },
+  "4311300000": {
+    "stn_id": "131",
+    "station_name": "청주",
+    "distance_km": 7.1,
+    "sido": "충청북도",
+    "sigungu": "청주시 흥덕구",
+    "nx": 67.0,
+    "ny": 106.0
+  },
+  "4311400000": {
+    "stn_id": "131",
+    "station_name": "청주",
+    "distance_km": 5.0,
+    "sido": "충청북도",
+    "sigungu": "청주시 청원구",
+    "nx": 69.0,
+    "ny": 107.0
+  },
+  "4313000000": {
+    "stn_id": "127",
+    "station_name": "충주",
+    "distance_km": 5.0,
+    "sido": "충청북도",
+    "sigungu": "충주시",
+    "nx": 76.0,
+    "ny": 114.0
+  },
+  "4315000000": {
+    "stn_id": "221",
+    "station_name": "제천",
+    "distance_km": 0.0,
+    "sido": "충청북도",
+    "sigungu": "제천시",
+    "nx": 81.0,
+    "ny": 118.0
+  },
+  "4372000000": {
+    "stn_id": "226",
+    "station_name": "보은",
+    "distance_km": 5.0,
+    "sido": "충청북도",
+    "sigungu": "보은군",
+    "nx": 73.0,
+    "ny": 103.0
+  },
+  "4373000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 22.4,
+    "sido": "충청북도",
+    "sigungu": "옥천군",
+    "nx": 71.0,
+    "ny": 99.0
+  },
+  "4374000000": {
+    "stn_id": "135",
+    "station_name": "추풍령",
+    "distance_km": 20.6,
+    "sido": "충청북도",
+    "sigungu": "영동군",
+    "nx": 74.0,
+    "ny": 97.0
+  },
+  "4374500000": {
+    "stn_id": "131",
+    "station_name": "청주",
+    "distance_km": 21.2,
+    "sido": "충청북도",
+    "sigungu": "증평군",
+    "nx": 71.0,
+    "ny": 110.0
+  },
+  "4375000000": {
+    "stn_id": "232",
+    "station_name": "천안",
+    "distance_km": 14.1,
+    "sido": "충청북도",
+    "sigungu": "진천군",
+    "nx": 68.0,
+    "ny": 111.0
+  },
+  "4376000000": {
+    "stn_id": "127",
+    "station_name": "충주",
+    "distance_km": 21.2,
+    "sido": "충청북도",
+    "sigungu": "괴산군",
+    "nx": 74.0,
+    "ny": 111.0
+  },
+  "4377000000": {
+    "stn_id": "127",
+    "station_name": "충주",
+    "distance_km": 25.5,
+    "sido": "충청북도",
+    "sigungu": "음성군",
+    "nx": 72.0,
+    "ny": 113.0
+  },
+  "4380000000": {
+    "stn_id": "121",
+    "station_name": "영월",
+    "distance_km": 20.6,
+    "sido": "충청북도",
+    "sigungu": "단양군",
+    "nx": 84.0,
+    "ny": 115.0
+  },
+  "4413100000": {
+    "stn_id": "232",
+    "station_name": "천안",
+    "distance_km": 15.8,
+    "sido": "충청남도",
+    "sigungu": "천안시 동남구",
+    "nx": 63.0,
+    "ny": 110.0
+  },
+  "4413300000": {
+    "stn_id": "232",
+    "station_name": "천안",
+    "distance_km": 21.2,
+    "sido": "충청남도",
+    "sigungu": "천안시 서북구",
+    "nx": 63.0,
+    "ny": 112.0
+  },
+  "4415000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 20.6,
+    "sido": "충청남도",
+    "sigungu": "공주시",
+    "nx": 63.0,
+    "ny": 102.0
+  },
+  "4418000000": {
+    "stn_id": "235",
+    "station_name": "보령",
+    "distance_km": 5.0,
+    "sido": "충청남도",
+    "sigungu": "보령시",
+    "nx": 54.0,
+    "ny": 100.0
+  },
+  "4420000000": {
+    "stn_id": "232",
+    "station_name": "천안",
+    "distance_km": 30.4,
+    "sido": "충청남도",
+    "sigungu": "아산시",
+    "nx": 60.0,
+    "ny": 110.0
+  },
+  "4421000000": {
+    "stn_id": "129",
+    "station_name": "서산",
+    "distance_km": 7.1,
+    "sido": "충청남도",
+    "sigungu": "서산시",
+    "nx": 51.0,
+    "ny": 110.0
+  },
+  "4423000000": {
+    "stn_id": "236",
+    "station_name": "부여",
+    "distance_km": 18.0,
+    "sido": "충청남도",
+    "sigungu": "논산시",
+    "nx": 62.0,
+    "ny": 97.0
+  },
+  "4425000000": {
+    "stn_id": "133",
+    "station_name": "대전",
+    "distance_km": 14.1,
+    "sido": "충청남도",
+    "sigungu": "계룡시",
+    "nx": 65.0,
+    "ny": 99.0
+  },
+  "4427000000": {
+    "stn_id": "129",
+    "station_name": "서산",
+    "distance_km": 18.0,
+    "sido": "충청남도",
+    "sigungu": "당진시",
+    "nx": 54.0,
+    "ny": 112.0
+  },
+  "4471000000": {
+    "stn_id": "238",
+    "station_name": "금산",
+    "distance_km": 0.0,
+    "sido": "충청남도",
+    "sigungu": "금산군",
+    "nx": 69.0,
+    "ny": 95.0
+  },
+  "4476000000": {
+    "stn_id": "236",
+    "station_name": "부여",
+    "distance_km": 0.0,
+    "sido": "충청남도",
+    "sigungu": "부여군",
+    "nx": 59.0,
+    "ny": 99.0
+  },
+  "4477000000": {
+    "stn_id": "140",
+    "station_name": "군산",
+    "distance_km": 7.1,
+    "sido": "충청남도",
+    "sigungu": "서천군",
+    "nx": 55.0,
+    "ny": 94.0
+  },
+  "4479000000": {
+    "stn_id": "236",
+    "station_name": "부여",
+    "distance_km": 22.4,
+    "sido": "충청남도",
+    "sigungu": "청양군",
+    "nx": 57.0,
+    "ny": 103.0
+  },
+  "4480000000": {
+    "stn_id": "129",
+    "station_name": "서산",
+    "distance_km": 21.2,
+    "sido": "충청남도",
+    "sigungu": "홍성군",
+    "nx": 55.0,
+    "ny": 106.0
+  },
+  "4481000000": {
+    "stn_id": "129",
+    "station_name": "서산",
+    "distance_km": 31.6,
+    "sido": "충청남도",
+    "sigungu": "예산군",
+    "nx": 58.0,
+    "ny": 107.0
+  },
+  "4482500000": {
+    "stn_id": "129",
+    "station_name": "서산",
+    "distance_km": 20.0,
+    "sido": "충청남도",
+    "sigungu": "태안군",
+    "nx": 48.0,
+    "ny": 109.0
+  },
+  "4711100000": {
+    "stn_id": "138",
+    "station_name": "포항",
+    "distance_km": 5.0,
+    "sido": "경상북도",
+    "sigungu": "포항시 남구",
+    "nx": 102.0,
+    "ny": 94.0
+  },
+  "4711300000": {
+    "stn_id": "138",
+    "station_name": "포항",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "포항시 북구",
+    "nx": 102.0,
+    "ny": 95.0
+  },
+  "4713000000": {
+    "stn_id": "283",
+    "station_name": "경주시",
+    "distance_km": 5.0,
+    "sido": "경상북도",
+    "sigungu": "경주시",
+    "nx": 100.0,
+    "ny": 91.0
+  },
+  "4715000000": {
+    "stn_id": "135",
+    "station_name": "추풍령",
+    "distance_km": 14.1,
+    "sido": "경상북도",
+    "sigungu": "김천시",
+    "nx": 80.0,
+    "ny": 96.0
+  },
+  "4717000000": {
+    "stn_id": "136",
+    "station_name": "안동",
+    "distance_km": 5.0,
+    "sido": "경상북도",
+    "sigungu": "안동시",
+    "nx": 91.0,
+    "ny": 106.0
+  },
+  "4719000000": {
+    "stn_id": "279",
+    "station_name": "구미",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "구미시",
+    "nx": 84.0,
+    "ny": 96.0
+  },
+  "4721000000": {
+    "stn_id": "272",
+    "station_name": "영주",
+    "distance_km": 11.2,
+    "sido": "경상북도",
+    "sigungu": "영주시",
+    "nx": 89.0,
+    "ny": 111.0
+  },
+  "4723000000": {
+    "stn_id": "281",
+    "station_name": "영천",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "영천시",
+    "nx": 95.0,
+    "ny": 93.0
+  },
+  "4725000000": {
+    "stn_id": "137",
+    "station_name": "상주",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "상주시",
+    "nx": 81.0,
+    "ny": 102.0
+  },
+  "4728000000": {
+    "stn_id": "273",
+    "station_name": "문경",
+    "distance_km": 7.1,
+    "sido": "경상북도",
+    "sigungu": "문경시",
+    "nx": 81.0,
+    "ny": 106.0
+  },
+  "4729000000": {
+    "stn_id": "143",
+    "station_name": "대구",
+    "distance_km": 7.1,
+    "sido": "경상북도",
+    "sigungu": "경산시",
+    "nx": 91.0,
+    "ny": 90.0
+  },
+  "4773000000": {
+    "stn_id": "278",
+    "station_name": "의성",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "의성군",
+    "nx": 90.0,
+    "ny": 101.0
+  },
+  "4775000000": {
+    "stn_id": "276",
+    "station_name": "청송군",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "청송군",
+    "nx": 96.0,
+    "ny": 103.0
+  },
+  "4776000000": {
+    "stn_id": "276",
+    "station_name": "청송군",
+    "distance_km": 25.5,
+    "sido": "경상북도",
+    "sigungu": "영양군",
+    "nx": 97.0,
+    "ny": 108.0
+  },
+  "4777000000": {
+    "stn_id": "277",
+    "station_name": "영덕",
+    "distance_km": 11.2,
+    "sido": "경상북도",
+    "sigungu": "영덕군",
+    "nx": 102.0,
+    "ny": 103.0
+  },
+  "4782000000": {
+    "stn_id": "288",
+    "station_name": "밀양",
+    "distance_km": 20.6,
+    "sido": "경상북도",
+    "sigungu": "청도군",
+    "nx": 91.0,
+    "ny": 86.0
+  },
+  "4783000000": {
+    "stn_id": "285",
+    "station_name": "합천",
+    "distance_km": 18.0,
+    "sido": "경상북도",
+    "sigungu": "고령군",
+    "nx": 83.0,
+    "ny": 87.0
+  },
+  "4784000000": {
+    "stn_id": "279",
+    "station_name": "구미",
+    "distance_km": 25.5,
+    "sido": "경상북도",
+    "sigungu": "성주군",
+    "nx": 83.0,
+    "ny": 91.0
+  },
+  "4785000000": {
+    "stn_id": "279",
+    "station_name": "구미",
+    "distance_km": 15.8,
+    "sido": "경상북도",
+    "sigungu": "칠곡군",
+    "nx": 85.0,
+    "ny": 93.0
+  },
+  "4790000000": {
+    "stn_id": "136",
+    "station_name": "안동",
+    "distance_km": 20.6,
+    "sido": "경상북도",
+    "sigungu": "예천군",
+    "nx": 86.0,
+    "ny": 107.0
+  },
+  "4792000000": {
+    "stn_id": "272",
+    "station_name": "영주",
+    "distance_km": 15.8,
+    "sido": "경상북도",
+    "sigungu": "봉화군",
+    "nx": 90.0,
+    "ny": 113.0
+  },
+  "4793000000": {
+    "stn_id": "130",
+    "station_name": "울진",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "울진군",
+    "nx": 102.0,
+    "ny": 115.0
+  },
+  "4794000000": {
+    "stn_id": "115",
+    "station_name": "울릉도",
+    "distance_km": 0.0,
+    "sido": "경상북도",
+    "sigungu": "울릉군",
+    "nx": 127.0,
+    "ny": 127.0
+  },
+  "4812100000": {
+    "stn_id": "255",
+    "station_name": "북창원",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "창원시 의창구",
+    "nx": 90.0,
+    "ny": 77.0
+  },
+  "4812300000": {
+    "stn_id": "255",
+    "station_name": "북창원",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "창원시 성산구",
+    "nx": 91.0,
+    "ny": 76.0
+  },
+  "4812500000": {
+    "stn_id": "155",
+    "station_name": "창원",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "창원시 마산합포구",
+    "nx": 89.0,
+    "ny": 76.0
+  },
+  "4812700000": {
+    "stn_id": "155",
+    "station_name": "창원",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "창원시 마산회원구",
+    "nx": 89.0,
+    "ny": 76.0
+  },
+  "4812900000": {
+    "stn_id": "155",
+    "station_name": "창원",
+    "distance_km": 10.0,
+    "sido": "경상남도",
+    "sigungu": "창원시 진해구",
+    "nx": 91.0,
+    "ny": 75.0
+  },
+  "4817000000": {
+    "stn_id": "192",
+    "station_name": "진주",
+    "distance_km": 10.0,
+    "sido": "경상남도",
+    "sigungu": "진주시",
+    "nx": 81.0,
+    "ny": 75.0
+  },
+  "4822000000": {
+    "stn_id": "162",
+    "station_name": "통영",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "통영시",
+    "nx": 87.0,
+    "ny": 68.0
+  },
+  "4824000000": {
+    "stn_id": "192",
+    "station_name": "진주",
+    "distance_km": 20.6,
+    "sido": "경상남도",
+    "sigungu": "사천시",
+    "nx": 80.0,
+    "ny": 71.0
+  },
+  "4825000000": {
+    "stn_id": "253",
+    "station_name": "김해시",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "김해시",
+    "nx": 95.0,
+    "ny": 77.0
+  },
+  "4827000000": {
+    "stn_id": "288",
+    "station_name": "밀양",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "밀양시",
+    "nx": 92.0,
+    "ny": 83.0
+  },
+  "4831000000": {
+    "stn_id": "294",
+    "station_name": "거제",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "거제시",
+    "nx": 90.0,
+    "ny": 69.0
+  },
+  "4833000000": {
+    "stn_id": "257",
+    "station_name": "양산시",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "양산시",
+    "nx": 97.0,
+    "ny": 79.0
+  },
+  "4872000000": {
+    "stn_id": "263",
+    "station_name": "의령군",
+    "distance_km": 5.0,
+    "sido": "경상남도",
+    "sigungu": "의령군",
+    "nx": 83.0,
+    "ny": 78.0
+  },
+  "4873000000": {
+    "stn_id": "263",
+    "station_name": "의령군",
+    "distance_km": 11.2,
+    "sido": "경상남도",
+    "sigungu": "함안군",
+    "nx": 86.0,
+    "ny": 77.0
+  },
+  "4874000000": {
+    "stn_id": "288",
+    "station_name": "밀양",
+    "distance_km": 25.5,
+    "sido": "경상남도",
+    "sigungu": "창녕군",
+    "nx": 87.0,
+    "ny": 83.0
+  },
+  "4882000000": {
+    "stn_id": "162",
+    "station_name": "통영",
+    "distance_km": 18.0,
+    "sido": "경상남도",
+    "sigungu": "고성군",
+    "nx": 85.0,
+    "ny": 71.0
+  },
+  "4884000000": {
+    "stn_id": "295",
+    "station_name": "남해",
+    "distance_km": 7.1,
+    "sido": "경상남도",
+    "sigungu": "남해군",
+    "nx": 77.0,
+    "ny": 68.0
+  },
+  "4885000000": {
+    "stn_id": "266",
+    "station_name": "광양시",
+    "distance_km": 15.8,
+    "sido": "경상남도",
+    "sigungu": "하동군",
+    "nx": 74.0,
+    "ny": 73.0
+  },
+  "4886000000": {
+    "stn_id": "289",
+    "station_name": "산청",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "산청군",
+    "nx": 76.0,
+    "ny": 80.0
+  },
+  "4887000000": {
+    "stn_id": "264",
+    "station_name": "함양군",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "함양군",
+    "nx": 74.0,
+    "ny": 82.0
+  },
+  "4888000000": {
+    "stn_id": "284",
+    "station_name": "거창",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "거창군",
+    "nx": 77.0,
+    "ny": 86.0
+  },
+  "4889000000": {
+    "stn_id": "285",
+    "station_name": "합천",
+    "distance_km": 0.0,
+    "sido": "경상남도",
+    "sigungu": "합천군",
+    "nx": 81.0,
+    "ny": 84.0
+  },
+  "5011000000": {
+    "stn_id": "184",
+    "station_name": "제주",
+    "distance_km": 0.0,
+    "sido": "제주특별자치도",
+    "sigungu": "제주시",
+    "nx": 53.0,
+    "ny": 38.0
+  },
+  "5013000000": {
+    "stn_id": "189",
+    "station_name": "서귀포",
+    "distance_km": 5.0,
+    "sido": "제주특별자치도",
+    "sigungu": "서귀포시",
+    "nx": 53.0,
+    "ny": 33.0
+  },
+  "5111000000": {
+    "stn_id": "101",
+    "station_name": "춘천",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "춘천시",
+    "nx": 73.0,
+    "ny": 134.0
+  },
+  "5113000000": {
+    "stn_id": "114",
+    "station_name": "원주",
+    "distance_km": 5.0,
+    "sido": "강원특별자치도",
+    "sigungu": "원주시",
+    "nx": 76.0,
+    "ny": 122.0
+  },
+  "5115000000": {
+    "stn_id": "105",
+    "station_name": "강릉",
+    "distance_km": 7.1,
+    "sido": "강원특별자치도",
+    "sigungu": "강릉시",
+    "nx": 92.0,
+    "ny": 131.0
+  },
+  "5117000000": {
+    "stn_id": "106",
+    "station_name": "동해",
+    "distance_km": 5.0,
+    "sido": "강원특별자치도",
+    "sigungu": "동해시",
+    "nx": 97.0,
+    "ny": 127.0
+  },
+  "5119000000": {
+    "stn_id": "216",
+    "station_name": "태백",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "태백시",
+    "nx": 95.0,
+    "ny": 119.0
+  },
+  "5121000000": {
+    "stn_id": "90",
+    "station_name": "속초",
+    "distance_km": 5.0,
+    "sido": "강원특별자치도",
+    "sigungu": "속초시",
+    "nx": 87.0,
+    "ny": 141.0
+  },
+  "5123000000": {
+    "stn_id": "106",
+    "station_name": "동해",
+    "distance_km": 7.1,
+    "sido": "강원특별자치도",
+    "sigungu": "삼척시",
+    "nx": 98.0,
+    "ny": 125.0
+  },
+  "5172000000": {
+    "stn_id": "212",
+    "station_name": "홍천",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "홍천군",
+    "nx": 75.0,
+    "ny": 130.0
+  },
+  "5173000000": {
+    "stn_id": "114",
+    "station_name": "원주",
+    "distance_km": 15.0,
+    "sido": "강원특별자치도",
+    "sigungu": "횡성군",
+    "nx": 77.0,
+    "ny": 125.0
+  },
+  "5175000000": {
+    "stn_id": "121",
+    "station_name": "영월",
+    "distance_km": 5.0,
+    "sido": "강원특별자치도",
+    "sigungu": "영월군",
+    "nx": 86.0,
+    "ny": 119.0
+  },
+  "5176000000": {
+    "stn_id": "121",
+    "station_name": "영월",
+    "distance_km": 20.6,
+    "sido": "강원특별자치도",
+    "sigungu": "평창군",
+    "nx": 84.0,
+    "ny": 123.0
+  },
+  "5177000000": {
+    "stn_id": "217",
+    "station_name": "정선군",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "정선군",
+    "nx": 89.0,
+    "ny": 123.0
+  },
+  "5178000000": {
+    "stn_id": "95",
+    "station_name": "철원",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "철원군",
+    "nx": 65.0,
+    "ny": 139.0
+  },
+  "5179000000": {
+    "stn_id": "101",
+    "station_name": "춘천",
+    "distance_km": 25.5,
+    "sido": "강원특별자치도",
+    "sigungu": "화천군",
+    "nx": 72.0,
+    "ny": 139.0
+  },
+  "5180000000": {
+    "stn_id": "211",
+    "station_name": "인제",
+    "distance_km": 15.8,
+    "sido": "강원특별자치도",
+    "sigungu": "양구군",
+    "nx": 77.0,
+    "ny": 139.0
+  },
+  "5181000000": {
+    "stn_id": "211",
+    "station_name": "인제",
+    "distance_km": 0.0,
+    "sido": "강원특별자치도",
+    "sigungu": "인제군",
+    "nx": 80.0,
+    "ny": 138.0
+  },
+  "5182000000": {
+    "stn_id": "90",
+    "station_name": "속초",
+    "distance_km": 18.0,
+    "sido": "강원특별자치도",
+    "sigungu": "고성군",
+    "nx": 85.0,
+    "ny": 145.0
+  },
+  "5183000000": {
+    "stn_id": "90",
+    "station_name": "속초",
+    "distance_km": 20.6,
+    "sido": "강원특별자치도",
+    "sigungu": "양양군",
+    "nx": 88.0,
+    "ny": 138.0
+  },
+  "5211100000": {
+    "stn_id": "146",
+    "station_name": "전주",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "전주시 완산구",
+    "nx": 63.0,
+    "ny": 89.0
+  },
+  "5211300000": {
+    "stn_id": "146",
+    "station_name": "전주",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "전주시 덕진구",
+    "nx": 63.0,
+    "ny": 89.0
+  },
+  "5213000000": {
+    "stn_id": "140",
+    "station_name": "군산",
+    "distance_km": 5.0,
+    "sido": "전북특별자치도",
+    "sigungu": "군산시",
+    "nx": 56.0,
+    "ny": 92.0
+  },
+  "5214000000": {
+    "stn_id": "146",
+    "station_name": "전주",
+    "distance_km": 18.0,
+    "sido": "전북특별자치도",
+    "sigungu": "익산시",
+    "nx": 60.0,
+    "ny": 91.0
+  },
+  "5218000000": {
+    "stn_id": "245",
+    "station_name": "정읍",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "정읍시",
+    "nx": 58.0,
+    "ny": 83.0
+  },
+  "5219000000": {
+    "stn_id": "247",
+    "station_name": "남원",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "남원시",
+    "nx": 68.0,
+    "ny": 80.0
+  },
+  "5221000000": {
+    "stn_id": "243",
+    "station_name": "부안",
+    "distance_km": 15.8,
+    "sido": "전북특별자치도",
+    "sigungu": "김제시",
+    "nx": 59.0,
+    "ny": 88.0
+  },
+  "5271000000": {
+    "stn_id": "146",
+    "station_name": "전주",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "완주군",
+    "nx": 63.0,
+    "ny": 89.0
+  },
+  "5272000000": {
+    "stn_id": "248",
+    "station_name": "장수",
+    "distance_km": 18.0,
+    "sido": "전북특별자치도",
+    "sigungu": "진안군",
+    "nx": 68.0,
+    "ny": 88.0
+  },
+  "5273000000": {
+    "stn_id": "238",
+    "station_name": "금산",
+    "distance_km": 18.0,
+    "sido": "전북특별자치도",
+    "sigungu": "무주군",
+    "nx": 72.0,
+    "ny": 93.0
+  },
+  "5274000000": {
+    "stn_id": "248",
+    "station_name": "장수",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "장수군",
+    "nx": 70.0,
+    "ny": 85.0
+  },
+  "5275000000": {
+    "stn_id": "244",
+    "station_name": "임실",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "임실군",
+    "nx": 66.0,
+    "ny": 84.0
+  },
+  "5277000000": {
+    "stn_id": "254",
+    "station_name": "순창군",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "순창군",
+    "nx": 63.0,
+    "ny": 79.0
+  },
+  "5279000000": {
+    "stn_id": "251",
+    "station_name": "고창군",
+    "distance_km": 5.0,
+    "sido": "전북특별자치도",
+    "sigungu": "고창군",
+    "nx": 56.0,
+    "ny": 80.0
+  },
+  "5280000000": {
+    "stn_id": "243",
+    "station_name": "부안",
+    "distance_km": 0.0,
+    "sido": "전북특별자치도",
+    "sigungu": "부안군",
+    "nx": 56.0,
+    "ny": 87.0
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- 기기(OS) 글자 크기 설정을 따른다 — 글자 크기는 모두 rem이라 함께 커진다(Modern Web Guidance respect-os-text-scale) -->
+    <meta name="text-scale" content="scale" />
+
+    <meta name="description" content="ORFA는 유기농업 매뉴얼과 농업 데이터를 기반으로 답변, 날씨, 토양 검정, 비료 처방, 병해충, 가격 정보를 제공하는 AI 어시스턴트입니다." />
+    <!-- 브라우저 머리·설치 앱 띠 색 = 화면 바탕(--orfa-canvas). 휴대폰 머리가 바탕 위에 투명하게 놓여 이어져 보인다(2026-11) -->
+    <meta name="theme-color" content="#f3f5f9" />
+    <!-- 밝은 화면만 쓴다(DESIGN.md 고정 팔레트) — 브라우저가 멋대로 어둡게 칠하지 않게. :root color-scheme은 index.css -->
+    <meta name="color-scheme" content="only light" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ORFA | 유기농업 AI 어시스턴트" />
+    <meta property="og:description" content="유기농업 현장 의사결정을 돕는 매뉴얼 기반 RAG 챗봇과 농업 데이터 대시보드" />
+    <!-- logo.png를 바꾸면 v 값도 바꿀 것: 링크 미리보기(텔레그램 등)는 이미지를 주소 단위로 캐시한다 -->
+    <meta property="og:image" content="https://www.orfa.shop/logo.png?v=20261005" />
+    <meta property="og:url" content="https://www.orfa.shop/" />
+    <meta property="og:site_name" content="ORFA" />
+    <meta name="twitter:card" content="summary" />
+    <title>ORFA | 유기농업 AI 어시스턴트</title>
+    <!-- 첫 그림(스크립트가 화면을 그리기 전)부터 앱과 같은 바탕·사이드바 자리 — 새로고침 때 흰 화면이 번쩍이지 않게(2026-11).
+         값은 index.css와 같게: 바탕 --orfa-canvas #f3f5f9, 사이드바 --orfa-nav #18233f, 폭 Layout.tsx --sidebar-width(접힘 3rem),
+         휴대폰(767px 이하)은 사이드바 없음. React가 #root를 그리면 이 자리표시는 사라진다. -->
+    <style>
+      html, body { margin: 0; background: #f3f5f9; }
+      #orfa-boot { position: fixed; inset: 0; display: flex; pointer-events: none; }
+      #orfa-boot > i { flex: none; width: calc(16.5rem + 20px); background: #18233f; }
+      html.orfa-sidebar-closed #orfa-boot > i { width: 3rem; }
+      @media (max-width: 767px) { #orfa-boot > i { display: none; } }
+    </style>
+    <script>try { if (localStorage.getItem('orfa.sidebar.open') === '0') document.documentElement.classList.add('orfa-sidebar-closed') } catch (e) {}</script>
+  </head>
+  <body>
+    <div id="root"><div id="orfa-boot" aria-hidden="true"><i></i></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

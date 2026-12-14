@@ -1,0 +1,72 @@
+# ORFA CI — exact-revision VPS 배포 안전망
+# 백엔드 pytest + 프론트 lint/vitest/build/browser. 성공한 push revision만 deploy_vps.sh가 허용한다.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      # 테스트는 네트워크를 쓰지 않는다(가격 스냅샷 경로는 tests/conftest.py에서 차단).
+      # Settings 필수 필드만 더미로 채운다.
+      OPENAI_API_KEY: sk-ci-dummy
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: uv sync --extra dev
+      - name: Run backend tests
+        run: uv run pytest tests/ -q
+
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Unit tests
+        run: npm test
+      - name: Type-check and build
+        run: npm run build
+      - name: Weather responsive browser regression
+        env:
+          ORFA_SKIP_BUILD: "1"
+        run: npm run test:weather:browser
+      - name: ScienceON browser regression
+        env:
+          ORFA_SKIP_BUILD: "1"
+          ORFA_SCIENCEON_TEST_OUT: ${{ runner.temp }}/scienceon-browser
+        run: npm run test:scienceon:browser
+      - name: Upload ScienceON browser failure evidence
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: scienceon-browser-failure-${{ github.run_id }}
+          path: ${{ runner.temp }}/scienceon-browser
+          if-no-files-found: warn
+          retention-days: 7

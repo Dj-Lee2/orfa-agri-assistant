@@ -1,0 +1,13 @@
+# ORFA RAG 품질 평가 전용 의존성 (운영 이미지에는 넣지 않는다).
+# 운영 서버에서 사이드카 venv(--system-site-packages)에 설치해 쓴다:
+#   scripts/eval/run_rag_quality_vps.sh setup
+deepeval==4.3.3
+ragas==0.4.3
+
+# RAGAS optional VertexAI import 호환 패치와 함께 쓰는 보안 수정 버전.
+# 운영 이미지 패키지는 변경하지 않고 평가 venv-secure에만 설치한다.
+langchain-community==0.4.2
+langchain-core==1.7.6
+langchain==1.4.9
+langchain-openai==1.2.1
+langchain-text-splitters==1.1.3

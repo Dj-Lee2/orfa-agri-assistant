@@ -1,0 +1,45 @@
+[project]
+name = "organic-rag-chatbot"
+version = "0.2.0"
+description = "유기농 RAG 챗봇 (React + FastAPI)"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.136.1",
+    "uvicorn==0.47.0",
+    "python-multipart==0.0.32",
+    "openai==2.37.0",
+    "psycopg[binary]==3.3.4",
+    "psycopg-pool==3.3.1",
+    "pydantic-settings==2.14.2",
+    "tiktoken==0.13.0",
+    "httpx==0.28.1",
+    "requests==2.34.2",
+    "certifi==2026.10.19",
+    "redis==8.1.0",
+    "python-dotenv==1.2.2",
+    "pyyaml==6.0.3",
+    # 보안: 하위 의존성의 취약 버전을 막기 위한 고정(OSV·Trivy 점검 기준)
+    "anyio==4.14.2",
+    "defusedxml==0.7.1",
+    "idna==3.20",
+    "tqdm==4.67.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.0.3",
+    "python-dotenv==1.2.2",
+    "openpyxl==3.1.5",
+    # 시험용 TestClient(starlette)가 httpx 대신 쓰는 전송 계층 — 운영 이미지에는 없다
+    "httpx2==2.16.0",
+    "httpcore2==2.16.0",
+]
+# 문헌 추출·임베딩 적재·분석 스크립트(scripts/rag_v3, scripts/ocr_scan_docs_to_chunks.py 등)만 쓴다.
+# 운영 이미지에는 넣지 않는다(backend/requirements.txt에 없음) — `uv sync --extra dev --extra ingest`.
+ingest = [
+    "pymupdf==1.27.2.3",
+    "numpy==2.4.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

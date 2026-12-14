@@ -1,0 +1,1869 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./styles/shadcn-tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ORFA UI 글자 단계 — `text-display`·`text-title`·`text-heading`·`text-subheading`·`text-body`·`text-label`.
+   새 화면은 text-[Npx]를 쓰지 않고 이 여섯 단계만 쓴다(docs/DESIGN.md §5). */
+@theme {
+  /* 2026-10-03 글자 키움 — 본문 17px(KRDS 기본), 가장 작은 글자 15px */
+  --text-display: 2.75rem;
+  --text-display--line-height: 1.15;
+  --text-display--font-weight: 600;
+  --text-title: 1.875rem;
+  --text-title--line-height: 1.3;
+  --text-title--font-weight: 600;
+  --text-heading: 1.25rem;
+  --text-heading--line-height: 1.4;
+  --text-heading--font-weight: 600;
+  --text-subheading: 1.125rem;
+  --text-subheading--line-height: 1.45;
+  --text-subheading--font-weight: 600;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+  --text-label: 0.9375rem;
+  --text-label--line-height: 1.45;
+  --text-label--font-weight: 500;
+}
+
+/* 휴대폰은 큰 숫자·제목만 한 단계 줄인다(본문·이름표는 그대로) */
+@media (max-width: 767px) {
+  :root {
+    --text-display: 2.25rem;
+    --text-title: 1.625rem;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  /* 밝은 화면만 쓴다고 브라우저에 알린다 — 기본 입력칸·스크롤바가 밝은 모양으로 그려진다(Modern Web Guidance dark-mode). */
+  color-scheme: only light;
+  /* 2026-10 디자인 시스템 v2 — shadcn sidebar-07(아이콘으로 접히는 사이드바).
+     2026-10-03 색: 남색·겨자 — 남색 사이드바·주색, 겨자는 지금 위치·포커스 표시에만.
+     바탕은 남색이 아주 살짝 도는 회색, 내용 판(카드·목록·내 농장 칸)은 흰색. */
+  --orfa-font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', '맑은 고딕', system-ui, sans-serif;
+  --orfa-font-display: var(--orfa-font-sans);
+  --orfa-font-number: var(--orfa-font-sans);
+  /* 글자 크기는 rem — 브라우저·기기 기본 글자 크기를 키우면 같이 커진다(기본 16px에서 17px 그대로, 2026-11) */
+  --orfa-base-font-size: 1.0625rem;
+  --orfa-base-line-height: 1.55;
+
+  /* 뼈대 — 남색이 아주 살짝 도는 회색. 글자 4단계는 모두 바탕 대비 4.5:1 이상. */
+  --orfa-canvas: #f3f5f9;
+  --orfa-canvas-strong: #e9edf4;
+  --orfa-surface: #ffffff;
+  --orfa-surface-soft: #e9edf4;
+  --orfa-rail: #e9edf4;
+  --orfa-tint: #e0e6f0;
+  --orfa-line: #d9dfea;
+  --orfa-line-strong: #bcc6d8;
+  --orfa-ink: #111a2e;
+  --orfa-ink-soft: #1e2842;
+  --orfa-text: #1e2842;
+  --orfa-text-soft: #3e4a65;
+  --orfa-muted: #55607a;
+  /* 예전 '흐림'(#a3a3a3, 대비 2.4)은 글자로 읽히지 않아 흐린 글자와 같은 값으로 */
+  --orfa-faint: #55607a;
+  /* 입력칸 안내 글 — 흰 칸 4.94:1, 바탕 4.53:1(2026-11, 예전 #808aa2는 3.46:1) */
+  --orfa-placeholder: #66708a;
+
+  /* 주색 — 남색. 화면당 주 행동·선택된 탭·링크에만 쓴다. */
+  --orfa-brand: #1f3b78;
+  --orfa-brand-strong: #182f61;
+  --orfa-brand-deep: #182f61;
+  --orfa-brand-soft: #dde5f5;
+  --orfa-brand-softer: #eef2fa;
+  /* 겨자 — 지금 위치(사이드바)·포커스 표시만. 밝은 바탕 위 글자로 쓰지 않는다(대비 1.8). */
+  --orfa-mustard: #f2b531;
+
+  /* 브랜드 마크 고정색(2026-10-05 로고 15번). 사이드바 다크 테마가 --orfa-ink 등을 덮어써도
+     로고 색은 바뀌면 안 되므로 전용 이름으로 둔다 — 값은 위 토큰과 같다. */
+  --orfa-logo-navy: #1f3b78;
+  --orfa-logo-ink: #111a2e;
+  --orfa-logo-mustard: #f2b531;
+  --orfa-logo-white: #ffffff;
+
+  /* 남색 사이드바 */
+  --orfa-nav: #18233f;
+  --orfa-nav-text: #e8ecf5;
+  --orfa-nav-muted: #a9b3cb;
+  --orfa-nav-active: #25345d;
+  --orfa-nav-line: #2a3760;
+  --orfa-nav-input: #202d52;
+  /* 남색 사이드바 위 오류 글자 — 일반 위험색 #b42318은 남색 위에서 2.4:1이라 안 읽힌다(8.3:1) */
+  --orfa-nav-danger: #ffa79a;
+
+  /* 상태 — 뜻이 있을 때만 */
+  --orfa-price-up: #c2410c;
+  --orfa-price-down: #1d4ed8;
+  /* 기상 — 비(글자·강한 표시)·비 막대·맑음 아이콘 */
+  --orfa-rain: #1d4ed8;
+  --orfa-rain-soft: #7fb8f9;
+  --orfa-sun: #c2410c;
+  --orfa-danger: #b42318;
+  --orfa-danger-soft: #fef6f5;
+  --orfa-danger-line: #f4cdc9;
+  --orfa-warning: #92400e;
+  --orfa-warning-soft: #fffaeb;
+  --orfa-warning-line: #fbdba4;
+  --orfa-success: #1f6b45;
+  /* 기간 그래프 평년 평균 선 — 자홍(검정 평균기온 선·주황 띠·파랑 강수와 겹쳐도 보이게, 2026-10 형님 선택) */
+  --orfa-normal-avg: #c026d3;
+  /* 기간 그래프 강수 막대 색(파랑 — 옛 하늘색은 옅어서 안 보였다)·평균 기온 선 굵기(2.5→1.5px), 2026-10 형님 선택 */
+  --orfa-chart-rain: #3b82f6;
+  --orfa-chart-tavg-width: 1.5px;
+  --orfa-success-soft: #e3f2e9;
+  /* 옛 보조색 이름은 주색 계열로 묶어 둔다(사용처를 건드리지 않고 색만 통일) */
+  --orfa-teal: var(--orfa-brand-deep);
+  --orfa-teal-soft: var(--orfa-brand-softer);
+  --orfa-teal-line: var(--orfa-line-strong);
+
+  /* 모서리·그림자 — 카드 12, 조작 8 (안쪽 = 바깥 − 여백) */
+  --orfa-radius-panel: 12px;
+  --orfa-radius-control: 8px;
+  --orfa-card-corner: 12px;
+  --orfa-control-corner: 8px;
+  --orfa-shadow-panel: 0 1px 2px rgba(17, 26, 46, 0.05);
+  --orfa-shadow-lift: 0 1px 3px rgba(17, 26, 46, 0.08), 0 8px 24px -8px rgba(17, 26, 46, 0.18);
+  --orfa-overlay: rgba(0, 0, 0, 0.5);
+
+  /* 여백 단계(4px 격자) */
+  --orfa-space-page-x: 16px;
+  --orfa-space-page-top: 8px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --orfa-space-page-x: 32px;
+    --orfa-space-page-top: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--orfa-font-sans);
+  font-size: var(--orfa-base-font-size);
+  line-height: var(--orfa-base-line-height);
+  letter-spacing: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  font-feature-settings: "kern" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.orfa-code-face {
+  font-family: var(--orfa-font-number);
+}
+
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
+/* 고르기 칸 — 브라우저 기본 select도 직접 만든 고르기(RegionListbox)와 같은 화살표·오른쪽 여백.
+   레이어 밖 규칙이라 px-* 유틸보다 오른쪽 여백이 이긴다(화살표와 글자가 겹치지 않게). 2026-11 디자인 점검 */
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10l5 5 5-5' fill='none' stroke='%2355607a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1rem 1rem;
+  padding-right: 2.25rem;
+}
+
+.orfa-sidebar-brand {
+  line-height: 1;
+}
+
+/* 접힌 레일 메뉴 아이콘 크기 — 펼친 사이드바(16px)보다 조금 크게 20px(2026-11 형님 지시: 32px는 너무 큼).
+   칸은 40px, 로고(32px)·아이콘 모두 칸 한가운데. */
+:root {
+  --orfa-rail-icon: 20px;
+}
+
+.orfa-sidebar-wordmark {
+  display: block;
+  color: var(--orfa-ink);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+}
+
+/* ORFA 아래 보조 워드마크 — 회색 작은 글씨, 한 줄 */
+.orfa-sidebar-wordmark-sub {
+  display: block;
+  color: var(--orfa-muted);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+/* 사이드바 펼침·접힘은 shadcn sidebar(width 200ms)에 맡긴다. 움직임 줄이기 설정이면 바로 바뀜. */
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="sidebar-gap"],
+  [data-slot="sidebar-container"] {
+    transition: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: max(16px, 1rem);
+    min-height: 44px;
+  }
+}
+
+#root {
+  height: 100dvh;
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  overflow: hidden;
+}
+
+/* 스크롤바 — 표준 scrollbar-color(상속)로 모든 스크롤 상자에. 막대 #808aa2는 흰 바탕 3.46:1·회색 바탕 3.17:1(3:1 이상,
+   예전 #bcc6d8은 1.7:1이라 스크롤 위치가 안 보였다). 고대비 설정이면 글자색. 사이드바는 아래 남색용 규칙 그대로.
+   Modern Web Guidance customize-scrollbar-color-and-thickness · adapt-scrollbar-to-contrast-preferences (2026-11) */
+:root {
+  --orfa-scrollbar-thumb: #808aa2;
+  scrollbar-color: var(--orfa-scrollbar-thumb) transparent;
+}
+@media (prefers-contrast: more) {
+  :root {
+    --orfa-scrollbar-thumb: var(--orfa-ink);
+  }
+}
+
+/* scrollbar-color를 모르는 옛 브라우저만 — 둘을 같이 주면 서로 다투므로 @supports로 가른다 */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--orfa-scrollbar-thumb);
+    border: 4px solid transparent;
+    border-radius: 8px;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--orfa-faint);
+    border: 4px solid transparent;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-button:single-button {
+    height: 16px;
+    display: block;
+    background: transparent;
+  }
+  ::-webkit-scrollbar-button:single-button:vertical:decrement {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='5'%3E%3Cpath d='M4 0L8 5H0z' fill='%2355607a'/%3E%3C/svg%3E") no-repeat center;
+  }
+  ::-webkit-scrollbar-button:single-button:vertical:increment {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='5'%3E%3Cpath d='M4 5L0 0h8z' fill='%2355607a'/%3E%3C/svg%3E") no-repeat center;
+  }
+}
+
+/* 남색 사이드바 — 막대 #bcc6d8은 남색 위 9:1이라 그대로 둔다 */
+.orfa-sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--orfa-line-strong) transparent;
+}
+@supports not (scrollbar-color: auto) {
+  .orfa-sidebar-scroll::-webkit-scrollbar {
+    width: 10px;
+  }
+  .orfa-sidebar-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .orfa-sidebar-scroll::-webkit-scrollbar-thumb {
+    background: var(--orfa-line-strong);
+    border: 3px solid transparent;
+    border-radius: var(--orfa-radius-control);
+    background-clip: padding-box;
+  }
+  .orfa-sidebar-scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--orfa-placeholder);
+  }
+  .orfa-sidebar-scroll::-webkit-scrollbar-button {
+    display: none;
+    height: 0;
+    width: 0;
+  }
+}
+
+@theme inline {
+  /* ORFA UI 상태 색 — 주의·위험·좋음은 뜻이 있을 때만 */
+  --color-caution: var(--orfa-warning);
+  --color-caution-soft: var(--orfa-warning-soft);
+  --color-caution-line: var(--orfa-warning-line);
+  --color-danger: var(--orfa-danger);
+  --color-danger-soft: var(--orfa-danger-soft);
+  --color-danger-line: var(--orfa-danger-line);
+  --color-success: var(--orfa-success);
+  --color-subtle: var(--orfa-text-soft);
+  --color-rain: var(--orfa-rain);
+  --color-rain-soft: var(--orfa-rain-soft);
+  --color-sun: var(--orfa-sun);
+  --font-heading: var(--orfa-font-display);
+  --font-sans: var(--orfa-font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: var(--orfa-canvas);
+  --foreground: var(--orfa-ink);
+  --card: var(--orfa-surface);
+  --card-foreground: var(--orfa-ink);
+  --popover: var(--orfa-surface);
+  --popover-foreground: var(--orfa-ink);
+  --primary: var(--orfa-brand);
+  --primary-foreground: #ffffff;
+  --secondary: var(--orfa-tint);
+  --secondary-foreground: var(--orfa-ink);
+  --muted: var(--orfa-surface-soft);
+  --muted-foreground: var(--orfa-muted);
+  --accent: var(--orfa-tint);
+  --accent-foreground: var(--orfa-ink);
+  --destructive: var(--orfa-danger);
+  --border: var(--orfa-line);
+  --input: var(--orfa-line-strong);
+  /* 포커스 링 — 차분한 남색(흰 바탕 대비 6.3). 사이드바 안에서는 겨자. */
+  --ring: #4a5f94;
+  --chart-1: var(--orfa-brand);
+  --chart-2: var(--orfa-brand-deep);
+  --chart-3: var(--orfa-ink);
+  --chart-4: var(--orfa-line-strong);
+  --chart-5: var(--orfa-brand-soft);
+  --radius: 0.625rem;
+  /* 사이드바 — 남색 바탕, 지금 위치는 한 단계 밝은 남색 + 겨자 표시 */
+  --sidebar: var(--orfa-nav);
+  --sidebar-foreground: var(--orfa-nav-text);
+  --sidebar-primary: var(--orfa-mustard);
+  --sidebar-primary-foreground: var(--orfa-nav);
+  --sidebar-accent: var(--orfa-nav-active);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: var(--orfa-nav-line);
+  --sidebar-ring: var(--orfa-mustard);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  /* 단추·입력칸은 부모 글자를 물려받는다 — 층(@layer base) 안에 두어 text-*·font-* 유틸이 이긴다.
+     예전엔 층 밖이라 모든 단추의 text-label·font-medium이 무시되고 17px/400으로 나왔다(Modern Web Guidance css). */
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  /* 여러 줄 제목은 줄 길이를 고르게(마지막 줄에 한두 낱말만 남지 않게) — 본문 문단은 아래 pretty.
+     층 안이라 text-pretty·text-wrap 유틸로 바꿀 수 있다(Modern Web Guidance improve-text-layout-and-legibility, 2026-11). */
+  h1,
+  h2,
+  h3,
+  [data-slot="dialog-title"] {
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  a[href],
+  label[for],
+  summary,
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+
+.orfa-chat-surface {
+  background: var(--orfa-surface);
+}
+
+.orfa-chat-page {
+  background: var(--orfa-surface);
+}
+
+.orfa-app-header {
+  border-bottom: 1px solid transparent;
+}
+
+.orfa-main-content {
+  padding-left: 0;
+}
+
+.orfa-chat-welcome-title {
+  display: none;
+}
+
+.orfa-chatbot-composer {
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  .orfa-main-content {
+    padding-left: 1rem;
+  }
+
+  .orfa-chat-welcome-title {
+    display: block;
+  }
+
+  .orfa-chatbot-empty {
+    padding-bottom: 9rem;
+  }
+
+  .orfa-chatbot-composer {
+    /* 환영 문구가 입력창에 붙어 보여 22px → 40px → 50px로 벌림 */
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  .orfa-chat-surface {
+    scrollbar-width: none;
+  }
+
+  .orfa-chat-surface::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.orfa-chat-workbench {
+  --orfa-chat-right-edge-offset: 0;
+  width: 100%;
+  margin-right: 0;
+  background: var(--orfa-surface);
+}
+
+@media (min-width: 640px) {
+  .orfa-chat-workbench {
+    --orfa-chat-right-edge-offset: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .orfa-chat-workbench {
+    --orfa-chat-right-edge-offset: 2rem;
+  }
+}
+
+@media (min-width: 1481px) {
+  .orfa-chat-workbench {
+    --orfa-chat-right-edge-offset: calc(2rem + ((100vw - 1480px) / 2));
+  }
+}
+
+.orfa-user-bubble {
+  background: var(--orfa-brand);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--orfa-surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.orfa-composer-surface {
+  min-height: 52px;
+  background: var(--orfa-surface);
+  border-color: var(--orfa-line);
+  box-shadow: none;
+  transition-property: border-color, background-color, outline-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+/* 동심 모서리(better-ui): 바깥 radius = 안쪽 radius + padding.
+   표면 24px, 패딩 8px(모바일 6px) → 안쪽 전송·마이크·고급·설정 버튼 16px(모바일 18px).
+   --composer-radius/--composer-padding은 thread.tsx가 표면에 심는 값. */
+.orfa-composer-surface :is(.aui-composer-send, .aui-composer-cancel, .orfa-composer-voice, .orfa-composer-mode-toggle, .orfa-composer-options-summary) {
+  border-radius: calc(var(--composer-radius, 24px) - var(--composer-padding, 8px));
+}
+
+.orfa-composer-surface:focus-within {
+  /* 입력 중 표시 — 바깥 링 없이 테두리만 포커스 남색(--ring, 흰 바탕 6.3:1)으로. 예전 #bcc6d8은 1.3:1이라 안 보였다(2026-11). */
+  background: var(--orfa-surface);
+  border-color: var(--ring);
+  box-shadow: none;
+  outline: none;
+}
+
+.orfa-composer-main-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.375rem;
+  min-height: 36px;
+}
+
+.orfa-composer-main-row .aui-composer-input {
+  flex: 1 1 auto;
+}
+
+.orfa-composer-row,
+.orfa-composer-row .aui-composer-action-wrapper,
+.orfa-composer-row .aui-composer-send,
+.orfa-composer-row .aui-composer-cancel {
+  align-items: center;
+}
+
+.orfa-composer-row .aui-composer-send,
+.orfa-composer-row .aui-composer-cancel {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.orfa-composer-row .aui-composer-voice-icon,
+.orfa-composer-row .aui-composer-send-icon,
+.orfa-composer-row .aui-composer-cancel-icon {
+  display: block;
+}
+
+.orfa-voice-recording-panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  z-index: 5;
+  display: flex;
+  min-width: min(18rem, calc(100vw - 2rem));
+  max-width: calc(100vw - 2rem);
+  align-items: center;
+  gap: 0.625rem;
+  border: 1px solid var(--orfa-line);
+  border-radius: 999px;
+  background: var(--orfa-surface);
+  padding: 0.5rem 0.625rem;
+  color: var(--orfa-ink);
+  box-shadow: none;
+}
+
+.orfa-voice-recording-orb {
+  display: inline-flex;
+  width: 1.75rem;
+  height: 1.75rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--orfa-text);
+  color: var(--orfa-surface);
+}
+
+.orfa-voice-wave {
+  display: inline-flex;
+  height: 1.125rem;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.1875rem;
+}
+
+.orfa-voice-wave span {
+  display: block;
+  width: 0.1875rem;
+  height: 0.875rem;
+  border-radius: 999px;
+  background: var(--orfa-faint);
+  transform: scaleY(0.45);
+  transform-origin: center;
+  animation: orfa-voice-wave 920ms ease-in-out infinite;
+}
+
+.orfa-voice-wave span {
+  /* 막대마다 120ms씩 늦게 — sibling-index()(Baseline 2026-08), 안 되는 브라우저는 마크업의 --sibling-index로.
+     출처: Chrome Modern Web Guidance `dynamic-sibling-animations`(CC BY 4.0). */
+  animation-delay: calc((var(--sibling-index, 1) - 1) * 120ms);
+  animation-delay: calc((sibling-index() - 1) * 120ms);
+}
+
+.orfa-voice-recording-panel[data-state="transcribing"] .orfa-voice-wave span {
+  background: var(--orfa-brand);
+  animation-duration: 680ms;
+}
+
+.orfa-voice-recording-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.orfa-voice-recording-title {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--orfa-ink);
+}
+
+.orfa-voice-recording-hint {
+  margin-top: 0.0625rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--orfa-muted);
+}
+
+@keyframes orfa-voice-wave {
+  0%, 100% {
+    transform: scaleY(0.42);
+  }
+  50% {
+    transform: scaleY(1.08);
+  }
+}
+
+.orfa-composer-footer {
+  /* 대화 화면 바탕(canvas)과 같은 색 — 흰 띠가 따로 보이지 않게(2026-10-03) */
+  background: var(--orfa-canvas);
+}
+
+.orfa-composer-options > summary::-webkit-details-marker {
+  display: none;
+}
+
+.orfa-composer-options-summary {
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+
+.orfa-composer-options[open] .orfa-composer-options-summary {
+  background: var(--orfa-tint);
+  color: var(--orfa-ink);
+}
+
+.orfa-composer-options-indicator {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--orfa-surface);
+  border-radius: 999px;
+  background: var(--orfa-brand);
+}
+
+.orfa-composer-options-panel {
+  width: min(18rem, calc(100vw - 2rem));
+}
+
+.orfa-composer-option-item {
+  min-height: 60px;
+  transition: background-color 160ms ease;
+}
+
+.orfa-composer-option-item[data-checked="true"] {
+  background: var(--orfa-brand-softer);
+}
+
+.orfa-composer-option-item[data-checked="true"] .orfa-composer-option-icon {
+  color: var(--orfa-brand-deep);
+}
+
+.orfa-composer-option-switch {
+  display: inline-flex;
+  width: 42px;
+  height: 24px;
+  flex: 0 0 42px;
+  align-items: center;
+  padding: 2px;
+  border: 1px solid var(--orfa-faint);
+  border-radius: 999px;
+  background: var(--orfa-line-strong);
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.orfa-composer-option-switch[data-checked="true"] {
+  border-color: var(--orfa-brand-strong);
+  background: var(--orfa-brand);
+}
+
+.orfa-composer-option-switch-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--orfa-surface);
+  box-shadow: 0 1px 2px rgba(25, 31, 40, 0.22);
+  transform: translate3d(0, 0, 0);
+  transition: transform 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.orfa-composer-option-switch[data-checked="true"] .orfa-composer-option-switch-thumb {
+  transform: translate3d(18px, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orfa-composer-option-item,
+  .orfa-composer-option-switch,
+  .orfa-composer-option-switch-thumb {
+    transition-duration: 0.01ms;
+  }
+}
+
+@media (max-width: 767px) {
+  .orfa-chatbot-empty {
+    justify-content: flex-end;
+    padding-top: 2rem !important;
+    padding-bottom: calc(env(safe-area-inset-bottom) + 0.875rem) !important;
+  }
+
+  .orfa-chatbot-empty .aui-thread-welcome-root {
+    margin-bottom: 0.375rem;
+  }
+
+  .orfa-chatbot-composer {
+    margin-top: 1.125rem !important;
+  }
+
+  .orfa-composer-surface {
+    --composer-padding: 6px; /* 동심 radius 계산용 — 아래 padding의 가로값과 같게 */
+    min-height: 54px;
+    padding: 4px 6px;
+  }
+
+  .orfa-composer-main-row {
+    min-height: 44px;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .orfa-composer-main-row .aui-composer-input {
+    align-self: center;
+    min-height: 44px;
+    /* 위아래 11px + 줄 22px(16px × 1.375) = 44px — 10px이면 남는 2px가 아래에만 붙어 글자가 1px 위로 떠 보였다(2026-11) */
+    padding: 11px 8px;
+    line-height: 1.375;
+  }
+
+  .orfa-composer-row {
+    min-height: 44px;
+  }
+
+  .orfa-composer-actions {
+    gap: 0.25rem;
+  }
+
+  .orfa-composer-row,
+  .orfa-composer-actions,
+  .orfa-composer-voice-wrapper {
+    align-self: center;
+    align-items: center;
+  }
+
+  .orfa-composer-options-summary,
+  .orfa-composer-row .orfa-composer-voice,
+  .orfa-composer-row .aui-composer-send,
+  .orfa-composer-row .aui-composer-cancel {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+  }
+
+  .orfa-composer-options-panel {
+    right: -96px;
+  }
+}
+
+.orfa-sources-card {
+  background: var(--orfa-surface);
+  border: 1px solid var(--orfa-line);
+  box-shadow: none;
+}
+
+.orfa-sources-toggle {
+  width: auto;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  gap: 0.25rem;
+  border-radius: 6px;
+  padding: 0.25rem 0.375rem;
+  color: var(--orfa-muted);
+}
+
+.orfa-sources-toggle-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.orfa-sources-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
+.orfa-sources-toggle[data-open="true"] {
+  background: var(--orfa-tint);
+  color: var(--orfa-ink);
+}
+
+.orfa-sources-item {
+  background: var(--orfa-surface);
+  border: 1px solid var(--orfa-line);
+  /* 고빈도 hover는 색상만 ≤150ms(better-ui 모션 절제) — translateY 리프트 제거 */
+  transition-property: border-color, background-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.orfa-sources-item:hover:not(:disabled) {
+  background: var(--orfa-surface-soft);
+  border-color: var(--orfa-line-strong);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orfa-composer-surface,
+  .orfa-sources-item {
+    transition: none;
+  }
+  .orfa-voice-wave span {
+    animation: none;
+    transform: scaleY(0.72);
+  }
+}
+
+@media (min-width: 768px) {
+  .orfa-composer-helper {
+    display: block;
+  }
+}
+
+.orfa-toss-shell .orfa-sources-card,
+.orfa-toss-shell .orfa-sources-item,
+.orfa-toss-shell .orfa-citation-badge,
+.orfa-toss-shell .orfa-source-count-badge,
+.orfa-toss-shell .orfa-source-page-badge {
+  border-radius: 4px !important;
+}
+
+.orfa-toss-shell .orfa-source-index-badge {
+  border-radius: 3px !important;
+}
+
+.orfa-answer-generating-text {
+  animation: orfa-text-blink 1.35s ease-in-out infinite;
+}
+
+.orfa-citation-badge {
+  display: inline-flex;
+  min-width: 1.6rem;
+  height: 1.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  border: 1px solid var(--orfa-line-strong);
+  background: var(--orfa-tint);
+  color: var(--orfa-brand-deep);
+  font-size: 1rem;
+  font-weight: 760;
+  line-height: 1;
+  margin-left: 0.18rem;
+  padding: 0 0.36rem;
+  /* 세로 정렬은 래퍼(span.align-middle)가 담당 — flex 아이템이라 vertical-align은 무효였음 */
+  box-shadow: none;
+  transition-property: background-color, border-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.orfa-citation-badge:hover:not(:disabled) {
+  background: var(--orfa-brand-soft);
+  border-color: var(--orfa-brand-soft);
+}
+
+/* 실시간 조회(kind=data) 인용 — 테두리로 문헌과 구분, 색은 브랜드 파랑 계열.
+   출처 카드의 .orfa-source-kind-badge[data-kind="data"]와 같은 팔레트. */
+.orfa-citation-badge[data-kind="data"] {
+  border-color: color-mix(in srgb, var(--orfa-brand) 35%, transparent);
+  background: var(--orfa-brand-softer);
+  color: var(--orfa-brand-deep);
+}
+
+.orfa-citation-badge[data-kind="data"]:hover:not(:disabled) {
+  background: var(--orfa-brand-soft);
+  border-color: color-mix(in srgb, var(--orfa-brand) 50%, transparent);
+}
+
+.orfa-citation-badge:disabled {
+  cursor: default;
+  color: var(--orfa-faint);
+  opacity: 0.78;
+}
+
+.orfa-citation-tooltip {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  z-index: 50;
+  display: grid;
+  gap: 0.2rem;
+  margin-bottom: 0.45rem;
+  width: max-content;
+  max-width: min(22rem, 78vw);
+  transform: translateX(-50%);
+  border-radius: 4px;
+  border: 1px solid var(--orfa-ink-soft);
+  background: var(--orfa-ink);
+  color: var(--orfa-surface);
+  padding: 0.55rem 0.7rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: none;
+}
+
+.orfa-citation-tooltip-kind {
+  color: var(--orfa-brand-soft);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.orfa-citation-tooltip-title {
+  color: var(--orfa-surface);
+}
+
+.orfa-citation-tooltip-action {
+  color: var(--orfa-line-strong);
+  font-size: 1rem;
+}
+
+.orfa-source-index-badge {
+  background: var(--orfa-brand);
+  color: var(--orfa-surface);
+}
+
+.orfa-source-kind-badge,
+.orfa-source-page-badge {
+  display: inline-flex;
+  min-width: 2.35rem;
+  height: 1.7rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  border: 1px solid var(--orfa-line-strong);
+  background: var(--orfa-tint);
+  color: var(--orfa-text-soft);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0 0.55rem;
+}
+
+@keyframes orfa-text-blink {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orfa-answer-generating-text {
+    animation: none;
+  }
+}
+
+/* ORFA shared page utilities */
+
+.orfa-page-title {
+  font-family: var(--orfa-font-sans);
+  font-size: 1.625rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--orfa-ink);
+  line-height: 1.3;
+}
+
+.orfa-page-body {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.orfa-panel {
+  border: 1px solid var(--orfa-line);
+  border-radius: var(--orfa-card-corner);
+}
+
+.orfa-panel {
+  background: var(--orfa-surface);
+}
+
+/* 빈 상태 바탕의 옅은 점 격자(장식 섹션을 늘리지 않고 '아직 비어 있음'만 알린다).
+   Pattern adapted from Uiverse.io by BadlyWrittenStylesheet (fluffy-bear-71) — MIT License, © 2023 Uiverse.io */
+
+/* 영농 일지 작업 내용 칸: 줄노트처럼 글줄 높이마다 가는 줄(글자와 줄이 맞도록 line-height와 같은 간격).
+   Pattern adapted from Uiverse.io by Yaya12085 (kind-snake-27) — MIT License, © 2023 Uiverse.io */
+
+.orfa-control {
+  min-height: 44px;
+  border: 1px solid var(--orfa-line);
+  border-radius: var(--orfa-control-corner);
+  background: var(--orfa-surface);
+  color: var(--orfa-text);
+  font-family: var(--orfa-font-sans);
+  font-size: var(--orfa-feature-control-size, 1.0625rem);
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.orfa-control:focus-visible {
+  /* 포커스 남색(--ring) — 예전 #bcc6d8은 흰 바탕 1.7:1로 안 보였다(2026-11, 3:1 이상) */
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.orfa-numeric {
+  font-family: var(--orfa-font-number);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "kern" 1;
+}
+
+.orfa-weather-label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--orfa-muted);
+}
+
+.orfa-weather-input {
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.orfa-weather-listbox-trigger {
+  min-height: 44px;
+}
+
+.orfa-weather-listbox-panel {
+  max-height: min(320px, 52dvh);
+  scrollbar-width: thin;
+  scrollbar-color: var(--orfa-scrollbar-thumb) transparent;
+}
+
+.orfa-weather-listbox-option {
+  min-height: 44px;
+}
+
+@supports not (scrollbar-color: auto) {
+  .orfa-weather-listbox-panel::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  .orfa-weather-listbox-panel::-webkit-scrollbar-thumb {
+    background: var(--orfa-scrollbar-thumb);
+    border: 3px solid transparent;
+    border-radius: var(--orfa-radius-control);
+    background-clip: padding-box;
+  }
+}
+
+/* Full sidebar feature-page internal type scale — all sidebar route text shares the same Pretendard hierarchy. */
+/* 2026-07-24 오너 결정: 전역 최소 16px(사이드바 메뉴 기준) — DESIGN.md §5 */
+
+/* text-[16px]/[17px]는 새 스케일의 라벨/본문 리터럴이라 매핑에서 제외 (2026-07-24) */
+
+.orfa-feature-card-title {
+  font-family: var(--orfa-font-sans);
+  font-size: var(--orfa-feature-title-size) !important;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+.orfa-feature-card-label,.orfa-weather-label {
+  font-family: var(--orfa-font-sans);
+  font-size: var(--orfa-feature-label-size) !important;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--orfa-muted);
+}
+
+.orfa-feature-card-body {
+  font-size: var(--orfa-feature-body-size) !important;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--orfa-text-soft);
+}
+
+.orfa-interaction-surface,
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-control-size, 1.0625rem) !important;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+.orfa-interaction-surface :where(h2),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(h2) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-section-size, 1.375rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  letter-spacing: 0 !important;
+}
+
+.orfa-interaction-surface :where(h3, h4, h5, h6, [data-slot="dialog-title"]),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(h3, h4, h5, h6, [data-slot="dialog-title"]) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-title-size, 1.125rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  letter-spacing: 0 !important;
+}
+
+.orfa-interaction-surface :where(p, li, dt, dd, td, summary),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(p, li, dt, dd, td, summary) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-body-size, 1.0625rem) !important;
+  font-weight: 400;
+  line-height: 1.5 !important;
+}
+
+.orfa-interaction-surface :where(label, th, small, figcaption),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(label, th, small, figcaption) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-label-size, 1rem) !important;
+  font-weight: 600;
+  line-height: 1.45 !important;
+}
+
+.orfa-interaction-surface :where(button, a, [role="option"], [role="menuitem"], [role="tab"]),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(button, a, [role="option"], [role="menuitem"], [role="tab"]) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-control-size, 1.0625rem) !important;
+  font-weight: 600;
+  line-height: 1.45 !important;
+}
+
+.orfa-interaction-surface :where(select, option, input, textarea),
+.orfa-toss-shell :where([role="listbox"], [role="menu"], [data-slot="dialog-content"], [data-slot="collapsible-content"]:not([data-sidebar] *)) :where(select, option, input, textarea) {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-control-size, 1.0625rem) !important;
+  font-weight: 400;
+  line-height: 1.5 !important;
+}
+
+.orfa-interaction-tooltip {
+  font-family: var(--orfa-font-sans) !important;
+  font-size: var(--orfa-feature-label-size, 1rem) !important;
+  font-weight: 600;
+  line-height: 1.45 !important;
+  letter-spacing: 0;
+}
+
+/* SVG 차트 말풍선(시세 기간 추이·일지 기록 달력). 어두운 바탕 + 아래 꼬리 — 꼬리는 가장자리에서
+   말풍선을 안쪽으로 당긴 만큼(--caret-dx) 옮겨 늘 가리킨 점 위에 둔다. 글자는 기능 페이지 계약(16px 이상).
+   Pattern adapted from Uiverse.io by johnliter (clever-lizard-46) — MIT License, © 2023 Uiverse.io */
+.orfa-chart-tip {
+  position: absolute;
+  z-index: 5;
+  display: grid;
+  gap: 1px;
+  padding: 6px 10px;
+  border-radius: var(--orfa-radius-control);
+  background: var(--orfa-ink);
+  color: var(--orfa-surface);
+  font-family: var(--orfa-font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 12px));
+}
+.orfa-chart-tip strong { font-size: 1.0625rem; font-weight: 600; }
+.orfa-chart-tip span { color: color-mix(in srgb, var(--orfa-surface) 78%, transparent); font-weight: 500; }
+.orfa-chart-tip::after {
+  position: absolute;
+  top: calc(100% - 1px);
+  left: calc(50% + var(--caret-dx, 0px));
+  border-width: 7px 6px 0;
+  border-style: solid;
+  border-color: var(--orfa-ink) transparent transparent;
+  content: "";
+  transform: translateX(-50%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orfa-chart-tip { animation: orfa-chart-tip-in 120ms ease-out; }
+}
+
+/* 필터 체크박스(자재 '유효 공시만'): 브라우저 기본 대신 둥근 상자 + 체크가 톡 튀어나오는
+   표시. 테두리 --orfa-faint(흰 바탕 3:1 이상). Pattern adapted from Uiverse.io by DaniloMGutavo (stupid-mouse-85) — MIT License, © 2023 Uiverse.io */
+.orfa-check {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-grid;
+  place-content: center;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  flex: none;
+  border: 1.5px solid var(--orfa-faint);
+  border-radius: 6px;
+  background: var(--orfa-surface) no-repeat center / 0 0;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, background-size 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.orfa-check:checked {
+  border-color: var(--orfa-brand);
+  background-color: var(--orfa-brand);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.4l2.9 2.9 6.1-6.6' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 14px 14px;
+}
+.orfa-check:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .orfa-check { transition: none; }
+}
+@keyframes orfa-chart-tip-in {
+  from { opacity: 0; translate: 0 3px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+.orfa-control {
+  font-size: var(--orfa-feature-control-size) !important;
+  line-height: 1.45;
+}
+
+/* 떠 있는 메뉴(대화 ⋮ 메뉴 등): 테두리는 구조가 아니라 깊이 표현이었으므로
+   better-ui 규칙대로 3겹 투명 box-shadow(1px 링 + 살짝 뜸 + 주변 깊이)로 바꾼다. */
+
+/* 눌림 피드백 — better-ui 규칙: 항상 scale 0.96(0.95 아래면 과장), 중단 가능한 transition, ease-out.
+   transform 대신 개별 scale 속성을 써 rotate/translate 유틸(회전 chevron 등)과 충돌하지 않는다.
+   disabled·aria-disabled 요소는 눌림 반응을 주지 않는다. */
+.orfa-press {
+  /* 누르기 전 기본값을 적어 두어야 scale 전이가 처음 누를 때도 부드럽게 시작한다(individual-transform-properties) */
+  scale: 1;
+  transition-property: scale, background-color, color, border-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.orfa-press:active:not(:disabled):not([aria-disabled="true"]) {
+  scale: 0.96;
+}
+
+/* 상태 아이콘 교차 페이드(better-ui icon-transitions, CSS 전용 — 모션 라이브러리 없음).
+   아이콘을 모두 DOM에 겹쳐 두고 opacity 0→1 · scale 0.25→1 · blur 4px→0 으로 바꾼다.
+   래퍼: .orfa-icon-swap, 아이콘: .orfa-icon-swap-icon[data-active="true|false"] */
+.orfa-icon-swap {
+  display: inline-grid;
+  place-items: center;
+}
+
+.orfa-icon-swap-icon {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  transition-property: opacity, scale, filter;
+  transition-duration: 300ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.orfa-icon-swap-icon[data-active="false"] {
+  opacity: 0;
+  scale: 0.25;
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+.orfa-icon-swap-icon[data-active="true"] {
+  opacity: 1;
+  scale: 1;
+  filter: blur(0px);
+}
+
+/* 이미지 외곽선(better-ui): 순수 검정 10% 1px, outline-offset −1px로 모서리 radius를 따라 안쪽에 그린다.
+   팔레트의 near-black을 쓰면 표면색이 묻어 보이므로 반드시 순수 검정. */
+.aui-attachment-tile-image,
+.aui-attachment-preview img {
+  outline: 1px solid oklch(0 0 0 / 0.1);
+  outline-offset: -1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orfa-icon-swap-icon {
+    transition: none;
+  }
+}
+
+/* Color/radius contract is now source-tokenized. Legacy runtime remap rules were removed. */
+.orfa-toss-shell {
+  background: var(--orfa-canvas);
+}
+
+.orfa-toss-shell .orfa-chat-surface,
+.orfa-toss-shell .orfa-chat-page,
+.orfa-toss-shell .orfa-chat-workbench {
+  background: var(--orfa-canvas);
+}
+
+.orfa-toss-shell .orfa-composer-voice[data-state="recording"] {
+  background-color: var(--orfa-text);
+  color: var(--orfa-surface);
+}
+
+.orfa-toss-shell .orfa-composer-voice[data-state="recording"]:hover {
+  background-color: var(--orfa-ink);
+}
+
+.orfa-toss-shell .orfa-voice-recording-orb {
+  background: var(--orfa-text);
+  color: var(--orfa-surface);
+}
+
+.orfa-toss-shell .orfa-composer-voice[data-state="transcribing"] {
+  background-color: var(--orfa-tint);
+  color: var(--orfa-ink-soft);
+}
+
+/* Feature-page mobile input guard — keep iOS from zooming focused controls (컨트롤 스케일 17px 유지). */
+
+@media (prefers-reduced-motion: reduce) {
+  .orfa-press {
+    transition: none;
+  }
+  .orfa-press:active:not(:disabled):not([aria-disabled="true"]) {
+    scale: 1;
+  }
+}
+
+.fertilizer-print-sheet {
+  page-break-inside: avoid;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: var(--orfa-surface);
+  }
+
+  #root {
+    display: block;
+    width: auto;
+    height: auto;
+    overflow: visible;
+  }
+
+  body.orfa-print-fertilizer * {
+    visibility: hidden;
+  }
+
+  body.orfa-print-fertilizer .fertilizer-print-sheet,
+  body.orfa-print-fertilizer .fertilizer-print-sheet * {
+    visibility: visible;
+  }
+
+  body.orfa-print-fertilizer .fertilizer-print-sheet {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+
+  body.orfa-print-fertilizer .fertilizer-print-sheet .print\:hidden,
+  body.orfa-print-fertilizer .fertilizer-print-sheet button {
+    display: none !important;
+  }
+}
+
+/* ── 출처 종류별 색상 (문헌·실시간 조회=브랜드 파랑, 웹=블루, 노트=회색) ── */
+.orfa-source-kind-badge[data-kind="pdf"] {
+  border-color: color-mix(in srgb, var(--orfa-brand) 35%, transparent);
+  background: var(--orfa-brand-softer);
+  color: var(--orfa-brand-deep);
+}
+.orfa-source-kind-badge[data-kind="web"] {
+  border-color: color-mix(in srgb, var(--orfa-brand) 35%, transparent);
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+.orfa-source-kind-badge[data-kind="note"] {
+  border-color: var(--orfa-line-strong);
+  background: var(--orfa-tint);
+  color: var(--orfa-text-soft);
+}
+.orfa-source-kind-badge[data-kind="data"] {
+  border-color: color-mix(in srgb, var(--orfa-brand) 35%, transparent);
+  background: var(--orfa-brand-softer);
+  color: var(--orfa-brand-deep);
+}
+/* 종류는 카드 안 배지(문헌·웹 자료·실시간 조회)가 말한다 — 왼쪽 색 띠는 뺐다(2026-11 기술 점검: 정보 중복·흔한 장식). */
+
+/* ── 실시간 조회 진행 표시 (chat-thread/tool-activity.tsx) ── */
+/* 휴대폰 터치 44px(DESIGN §휴대폰) — 답변 도구줄은 아이콘 크기 그대로 두고 누르는 칸만 키운다.
+   인용 번호는 글줄 안에 있어 모양은 두고 보이지 않는 누름 칸(::after)만 위아래로 넓힌다. */
+@media (max-width: 767px) {
+  .aui-assistant-action-bar-root .aui-button-icon,
+  .orfa-sources-toggle {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .aui-assistant-action-bar-root {
+    gap: 0;
+  }
+  .orfa-citation-badge {
+    position: relative;
+    z-index: 1;
+  }
+  .orfa-citation-badge::after {
+    content: "";
+    position: absolute;
+    inset: -9px -3px;
+  }
+}
+
+/* 실시간 조회 진행 — '답변을 생성 중...' 아래 글줄(칩·상자 없이, DESIGN §로딩). */
+.orfa-tool-activity {
+  display: grid;
+  gap: 2px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.orfa-tool-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--orfa-text-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.orfa-tool-activity-item[data-status="done"] svg {
+  color: var(--orfa-brand);
+}
+.orfa-tool-activity-item[data-status="error"] {
+  color: var(--orfa-muted);
+}
+.orfa-tool-activity-state {
+  color: var(--orfa-muted);
+}
+
+/* 출처 스니펫 — 2줄 말줄임 (검색결과식 발췌) */
+.orfa-source-snippet {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ScienceON 연구자료 화면 — range media syntax를 지원하지 않는 브라우저도 대응 */
+.orfa-research-search-row,
+.orfa-research-filters {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 640px) {
+  .orfa-research-search-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .orfa-research-search-row > button {
+    min-width: 7rem;
+  }
+
+  .orfa-research-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .orfa-research-panel-head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* 서지 정보 — 창 폭이 아니라 결과 카드(article.@container) 폭으로 고른다. 사이드바가 열린 900~1200px 창에서
+   카드가 500px대인데도 6칸이 되어 값(ISSN·쪽)이 글자 중간에서 끊기던 것(2026-11, Modern Web Guidance size-aware-styling).
+   카드 30rem 이상: 이름표 왼쪽 한 칸 / 50rem 이상: 6칸 격자, 이름표를 값 위에 두고 칸 폭을 정해 카드 끝까지 채운다
+   (소속기관 3 · 권·호 1 · 쪽 1 · ISSN 1 / ISBN 2 · 초록·키워드 6). */
+@container (min-width: 30rem) {
+  .orfa-research-detail-row {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+}
+
+@container (min-width: 50rem) {
+  .orfa-research-meta {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    row-gap: 0.75rem;
+  }
+  .orfa-research-meta > .orfa-research-detail-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.125rem;
+    /* 같은 줄 옆 칸 값이 두 줄이어도 이름표·값이 위에 붙어 줄이 맞게 */
+    align-content: start;
+  }
+  .orfa-research-meta > .orfa-span-1 { grid-column: span 1; }
+  .orfa-research-meta > .orfa-span-2 { grid-column: span 2; }
+  .orfa-research-meta > .orfa-span-3 { grid-column: span 3; }
+  .orfa-research-meta > .orfa-span-6 { grid-column: 1 / -1; }
+}
+
+@media (min-width: 1024px) {
+  .orfa-research-filters {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr) minmax(0, 0.8fr) minmax(0, 1fr);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   디자인 시스템 v2 글자 단계 (2026-10, sidebar-07 기준)
+   모든 기능 화면이 같은 단계를 쓴다 — 조회 화면만 따로 작게 쓰던 규칙을 하나로.
+   본문 16 / 조작 15 / 이름표 14 / 카드 제목 17 / 묶음 제목 19 / 화면 제목 28(휴대폰 24)
+   굵기: 제목 600~700, 단추·링크 500, 본문 400 — Pretendard는 같은 숫자도 진해 보여 한 단계 낮춘다.
+   ───────────────────────────────────────────────────────────── */
+
+.orfa-page-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+@media (max-width: 767px) {
+  .orfa-page-title {
+    font-size: 1.5rem;
+  }
+}
+
+.orfa-feature-card-label,.orfa-weather-label {
+  font-weight: 500;
+}
+
+.orfa-control {
+  font-weight: 400;
+}
+
+/* 카드 — 선 하나 + 아주 옅은 그림자(떠 보이지 않게) */
+.orfa-panel {
+  box-shadow: var(--orfa-shadow-panel);
+}
+
+/* sidebar-07 글자 — 펼친 사이드바와 휴대폰 서랍(data-mobile) 모두. 서랍 틀이 text-sm(14px)이라 크기는 여기서 정한다.
+   단추 글자 규칙을 @layer base로 옮긴 뒤(2026-11) 메뉴 줄은 Sidebar.tsx의 text-[16px]가 먹지만, 브랜드·접기·필지 등록
+   단추는 크기 유틸 없이 sidebar 부품의 text-sm(14px)을 받으므로 아래 단추 규칙은 남긴다. */
+[data-sidebar="sidebar"] {
+  font-size: 1rem;
+}
+[data-sidebar="sidebar"] [data-slot="sidebar-group-label"] {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--orfa-nav-muted);
+}
+[data-sidebar="sidebar"] [data-sidebar="menu-sub-button"],
+[data-sidebar="sidebar"] [data-sidebar="menu-button"] {
+  font-size: 1rem;
+}
+
+/* 남색 사이드바 안(펼친 사이드바·휴대폰 서랍): 글자·선·입력칸 색을 어두운 바탕용으로 다시 맞춘다 */
+[data-sidebar="sidebar"] {
+  --orfa-ink: var(--orfa-nav-text);
+  --orfa-text: var(--orfa-nav-text);
+  --orfa-text-soft: var(--orfa-nav-muted);
+  --orfa-muted: var(--orfa-nav-muted);
+  --orfa-faint: var(--orfa-nav-muted);
+  --orfa-line: var(--orfa-nav-line);
+  --orfa-tint: var(--orfa-nav-active);
+  --orfa-placeholder: #8b97b0;
+  --foreground: var(--orfa-nav-text);
+  --muted-foreground: var(--orfa-nav-muted);
+  --background: var(--orfa-nav-input);
+  --border: var(--orfa-nav-line);
+  --input: var(--orfa-nav-line);
+  --accent: var(--orfa-nav-active);
+  --accent-foreground: #ffffff;
+  --primary: var(--orfa-mustard);
+  --primary-foreground: var(--orfa-nav);
+  --ring: var(--orfa-mustard);
+}
+.orfa-main-sidebar [data-slot="sidebar-menu-sub"] {
+  margin-inline: 1rem 0;
+  padding-right: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   ORFA UI 화면 틀(.orfa-ui) — src/components/system 부품을 쓰는 화면.
+   옛 .orfa-page-shell 덮어쓰기 규칙을 받지 않고, 안쪽의 옛 부품(지역 선택 등)이
+   쓰는 변수만 새 단계로 맞춘다.
+   ───────────────────────────────────────────────────────────── */
+.orfa-ui {
+  --orfa-feature-label-size: 0.9375rem;
+  --orfa-feature-body-size: 1.0625rem;
+  --orfa-feature-control-size: 1.0625rem;
+  --orfa-feature-title-size: 1.125rem;
+  --orfa-feature-section-size: 1.25rem;
+  /* 모든 화면 같은 폭(1360)·가운데(2026-11 형님 결정) — 예전엔 1120(목록·기록)과 1360(지도·기상·토양·비료·필지)
+     두 폭이라 넓은 모니터에서 화면마다 본문 시작 x가 달랐다(1920에서 458 vs 582). 이제 기상 조회 자리로 하나. */
+  width: min(100%, 1360px);
+  margin-inline: auto;
+  padding: var(--orfa-space-page-top) var(--orfa-space-page-x) 64px;
+  color: var(--orfa-text-soft);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.orfa-ui .orfa-weather-label {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--orfa-muted);
+}
+
+.orfa-ui .orfa-weather-input,
+.orfa-ui .orfa-control {
+  font-size: 1.0625rem;
+}
+
+/* 숫자 — 자릿수가 바뀌어도 흔들리지 않게 */
+.orfa-ui .tabular-nums,
+.orfa-ui [data-numeric] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   비료 처방 노드 흐름 — 민무늬 판 위 노드, 앞 노드 → 뒤 노드 연결선(토양건강성 실험실 '노드 흐름'과 같은 모양).
+   앞 노드가 끝나면 선이 남색 실선, 아직이면 회색 점선.
+   ───────────────────────────────────────────────────────────── */
+.orfa-flow-canvas {
+  padding: 24px;
+  border: 1px solid var(--orfa-line);
+  border-radius: var(--orfa-radius-panel);
+  background-color: var(--orfa-canvas-strong);
+}
+@media (max-width: 767px) {
+  .orfa-flow-canvas { padding: 12px; }
+}
+.orfa-flow-edges { position: absolute; inset: 0; z-index: 0; overflow: visible; pointer-events: none; }
+.orfa-flow-edge { fill: none; stroke: var(--orfa-line-strong); stroke-width: 1.75; stroke-dasharray: 5 5; transition: stroke 200ms ease-out; }
+.orfa-flow-port { fill: var(--orfa-surface); stroke: var(--orfa-line-strong); stroke-width: 1.5; }
+.orfa-flow-edges g[data-done] .orfa-flow-edge { stroke: var(--orfa-brand); stroke-dasharray: none; }
+.orfa-flow-edges g[data-done] .orfa-flow-port { stroke: var(--orfa-brand); }
+@media (prefers-reduced-motion: reduce) {
+  .orfa-flow-edge { transition: none; }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   농업 환경 지도(/map) — 지도는 화면 틀을 조금 더 넓게 쓴다.
+   ───────────────────────────────────────────────────────────── */
+/* 화면 스크롤 상자는 처음부터 스크롤 막대 자리를 비워 둔다 — 자료가 들어와 내용이 길어지는 순간 막대가 생기며
+   가운데 맞춘 본문이 옆으로 8px 밀리던 것(2026-11 강력 새로고침 때 '화면이 옆으로 움직였다 돌아온다'). */
+[data-page-scroll] {
+  scrollbar-gutter: stable;
+}
+
+/* 늦을 때만 보이는 표시(화면 조각 받기 등) — 0.8초 동안 투명, 그 뒤 살짝 나타난다 */
+.orfa-late-reveal {
+  animation: orfa-late-reveal 160ms ease-out 800ms both, spin 1s linear infinite;
+}
+@keyframes orfa-late-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* 로딩 뼈대·'불러오는 중…' — 0.5초 넘게 걸릴 때만 */
+.orfa-late-show {
+  animation: orfa-late-reveal 160ms ease-out 500ms both;
+}
+/* 같은 뜻, 회전 없이 — 늦을 때만 보이는 안내 글(1초 뒤) */
+.orfa-late-fade {
+  animation: orfa-late-reveal 160ms ease-out 1000ms both;
+}
+@media (prefers-reduced-motion: reduce) {
+  /* 움직임 줄이기에서도 '불러오는 중'임은 보이게 — 멈춘 고리 대신 아주 느린 회전(Modern Web Guidance spinner) */
+  .orfa-late-reveal { animation: orfa-late-reveal 1ms linear 800ms both, spin 6s linear infinite; }
+  .orfa-late-fade { animation: orfa-late-reveal 1ms linear 1000ms both; }
+  .orfa-late-show { animation: orfa-late-reveal 1ms linear 500ms both; }
+}
+
+/* 틀이 넓어져도 문단은 읽기 좋은 폭에서 줄바꿈(약 60자) — 출처·안내 문단이 1300px 한 줄로 늘어지지 않게 */
+.orfa-ui p {
+  max-width: 64rem;
+}
+
+/* 오른쪽 내 농장 칸(300px)이 붙어도 본문은 칸이 없을 때와 같은 x에서 시작한다.
+   본문 상자 폭 = 전체 − 300 → 칸 없을 때의 왼쪽 여백 (전체 − 1360)/2 = 50% − 530px(본문 상자 기준). */
+.orfa-rail-body > .orfa-ui {
+  --orfa-rail-offset: max(0px, calc(50% - 530px));
+  margin-left: var(--orfa-rail-offset);
+  margin-right: 0;
+  width: min(calc(100% - var(--orfa-rail-offset)), 1360px);
+}
+
+.orfa-ui.orfa-ui--wide {
+  width: min(100%, 1360px); /* 지금은 기본 폭과 같다 — 화면이 넓은 틀을 원한다는 표시로만 남김 */
+}
+
+.orfa-envmap .maplibregl-ctrl-attrib {
+  font-size: 0.6875rem;
+}
+
+.orfa-envmap-sido-label {
+  pointer-events: none;
+  font-family: var(--font-sans, 'Pretendard Variable', sans-serif);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--orfa-ink);
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff;
+  white-space: nowrap;
+}
+
+.orfa-envmap-range {
+  accent-color: var(--orfa-brand);
+  height: 24px;
+}
+
+/* 휴대폰 — 지도 확대·축소 단추와 시간 막대도 손가락 44px(2026-11 점검) */
+@media (max-width: 767px) {
+  .orfa-envmap-range {
+    height: 44px;
+  }
+  .orfa-envmap .maplibregl-ctrl-group button {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.orfa-envmap--far .orfa-envmap-sido-label[data-minor] {
+  display: none;
+}
+
+.orfa-envmap .maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgb(255 255 255 / 0.9);
+}
+
+/* 남색 사이드바 안은 어두운 바탕 — 검색칸 지우기(×) 같은 기본 부품을 어두운 모양으로 그린다
+   (Modern Web Guidance component-specific-light-dark-theme). */
+[data-sidebar="sidebar"] {
+  color-scheme: dark;
+}
+
+/* Windows 고대비(강제 색) 모드 — 그림자·배경으로만 그린 상태 표시가 사라지는 것을 시스템 색으로 되살린다.
+   평소 화면에는 영향이 없다. Tailwind의 outline-none·ring(@layer utilities)보다 이 규칙(층 밖)이 이긴다.
+   Modern Web Guidance: color(강제 색), accessibility(초점 표시), checkbox. */
+@media (forced-colors: active) {
+  /* 키보드 초점: ring(box-shadow)은 강제 색에서 지워지므로 실제 외곽선으로 */
+  :focus-visible {
+    outline: 2px solid CanvasText;
+    outline-offset: 2px;
+  }
+
+  /* 고른 상태(보기 전환·거르기 알약·탭·목록 선택·지금 위치) */
+  [aria-pressed="true"],
+  [role="tab"][aria-selected="true"],
+  [role="option"][aria-selected="true"],
+  [data-sidebar="menu-button"][data-active="true"],
+  [aria-current="page"] {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    border-color: Highlight;
+    color: HighlightText;
+  }
+
+  /* 체크박스: 배경색 + 흰 체크 그림은 강제 색에서 안 보인다 → 브라우저 기본 상자로 */
+  .orfa-check,
+  .orfa-check:checked {
+    appearance: auto;
+    -webkit-appearance: auto;
+    background-image: none;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   유기 방제 수단 — 작물 → 병해충 → 방제 수단 → 허용물질 항목 연결 그림(비료 처방 노드 흐름과 같은 판·선).
+   ───────────────────────────────────────────────────────────── */
+.orfa-kg-diagram {
+  display: block;
+  margin-top: 16px;
+  border: 1px solid var(--orfa-line);
+  border-radius: var(--orfa-radius-panel);
+  background-color: var(--orfa-canvas-strong);
+}
+.orfa-kg-edge { fill: none; stroke: var(--orfa-brand); stroke-width: 1.5; }
+.orfa-kg-diagram rect { fill: var(--orfa-surface); stroke: var(--orfa-line-strong); stroke-width: 1; }
+.orfa-kg-diagram text { fill: var(--orfa-text); font-size: var(--text-label); }
+.orfa-kg-diagram text[data-part='count'] { fill: var(--orfa-muted); font-variant-numeric: tabular-nums; }
+.orfa-kg-diagram g[data-tone='crop'] text,
+.orfa-kg-diagram g[data-tone='pest'] text { font-weight: 600; fill: var(--orfa-ink); }
+.orfa-kg-diagram g[data-tone='pest'] rect { fill: var(--orfa-brand-soft); stroke: var(--orfa-brand); }
+.orfa-kg-diagram g[data-tone='item'] rect { fill: var(--orfa-canvas); }

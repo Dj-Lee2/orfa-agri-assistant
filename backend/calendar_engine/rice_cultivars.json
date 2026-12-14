@@ -1,0 +1,156 @@
+{
+  "source": "이현석·황운하·정재혁·양서영·임연화·최명구·정남진·이충근·최경진. 2019. 농가재배 주요 벼 품종들의 출수에 영향을 미치는 온도 반응과 한계일장 구명 연구. 한국작물학회지 64(4): 323–335. Table 6(화아분화 = 출수 전 32일 열). 농촌진흥청 연구사업 PJ01248802.",
+  "model": "하루 출수 반응 = ((T−10)/(29.2−10)) × ((한계일장−일장)/(한계일장−12)), 둘 다 0~1로 자름. 파종부터 누적해 화아분화 값에 닿는 날 + 32일 = 출수.",
+  "standard_heading_source": "농촌진흥청 국립식량과학원 벼 품종해설서 2024(공공데이터포털 15138026) 출수기(보통기 보비) — 있는 품종만. 오대·운광 조기재배형은 강원농기원 춘천 시험(7/30·7/31).",
+  "fbd_value_note": "fbd_value 는 논문 Table 6(화아분화 = 출수 전 32일 열). 황금누리는 Table 9 에서 역산, 영호진미는 값이 없어 생태형 평균(ecotype_defaults)을 쓴다.",
+  "ecotype_defaults": {
+    "early": {
+      "label": "조생종",
+      "critical_daylength": "18:30",
+      "fbd_value": 16.8,
+      "n_cultivars": 4
+    },
+    "mid": {
+      "label": "중생종",
+      "critical_daylength": "16:26",
+      "fbd_value": 14.9,
+      "n_cultivars": 3
+    },
+    "midlate": {
+      "label": "중만생종",
+      "critical_daylength": "16:08",
+      "fbd_value": 14.2,
+      "n_cultivars": 10
+    }
+  },
+  "cultivars": [
+    {
+      "name": "운광",
+      "ecotype": "early",
+      "critical_daylength": "19:20",
+      "fbd_value": 18.8,
+      "standard_heading": "07-31"
+    },
+    {
+      "name": "오대",
+      "ecotype": "early",
+      "critical_daylength": "18:14",
+      "fbd_value": 15.5,
+      "standard_heading": "07-30"
+    },
+    {
+      "name": "고시히카리",
+      "ecotype": "early",
+      "critical_daylength": "18:58",
+      "fbd_value": 18.5,
+      "standard_heading": null
+    },
+    {
+      "name": "조평",
+      "ecotype": "early",
+      "critical_daylength": "17:30",
+      "fbd_value": 14.4,
+      "standard_heading": null
+    },
+    {
+      "name": "대보",
+      "ecotype": "mid",
+      "critical_daylength": "16:08",
+      "fbd_value": 12.5,
+      "standard_heading": "08-14"
+    },
+    {
+      "name": "하이아미",
+      "ecotype": "mid",
+      "critical_daylength": "16:15",
+      "fbd_value": 16.6,
+      "standard_heading": "08-15"
+    },
+    {
+      "name": "삼덕",
+      "ecotype": "mid",
+      "critical_daylength": "16:55",
+      "fbd_value": 15.6,
+      "standard_heading": null
+    },
+    {
+      "name": "새누리",
+      "ecotype": "midlate",
+      "critical_daylength": "15:58",
+      "fbd_value": 14.6,
+      "standard_heading": null
+    },
+    {
+      "name": "신동진",
+      "ecotype": "midlate",
+      "critical_daylength": "15:56",
+      "fbd_value": 12.9,
+      "standard_heading": null
+    },
+    {
+      "name": "추청",
+      "ecotype": "midlate",
+      "critical_daylength": "16:36",
+      "fbd_value": 16.6,
+      "standard_heading": null
+    },
+    {
+      "name": "삼광",
+      "ecotype": "midlate",
+      "critical_daylength": "16:44",
+      "fbd_value": 14.6,
+      "standard_heading": "08-17"
+    },
+    {
+      "name": "일품",
+      "ecotype": "midlate",
+      "critical_daylength": "15:35",
+      "fbd_value": 10.9,
+      "standard_heading": null
+    },
+    {
+      "name": "새일미",
+      "ecotype": "midlate",
+      "critical_daylength": "16:26",
+      "fbd_value": 16.9,
+      "standard_heading": null
+    },
+    {
+      "name": "황금누리",
+      "ecotype": "midlate",
+      "critical_daylength": "15:33",
+      "fbd_value": 11.25,
+      "standard_heading": null,
+      "fbd_note": "Table 6 에 값 없음 — Table 9 의 12:00 일장 출수 소요일수(44.0일)에서 (44.0−32)×0.9375 로 역산"
+    },
+    {
+      "name": "동진찰",
+      "ecotype": "midlate",
+      "critical_daylength": "16:20",
+      "fbd_value": 14.1,
+      "standard_heading": null
+    },
+    {
+      "name": "일미",
+      "ecotype": "midlate",
+      "critical_daylength": "16:29",
+      "fbd_value": 16.8,
+      "standard_heading": null
+    },
+    {
+      "name": "호품",
+      "ecotype": "midlate",
+      "critical_daylength": "16:13",
+      "fbd_value": 13.3,
+      "standard_heading": "08-16"
+    },
+    {
+      "name": "영호진미",
+      "ecotype": "midlate",
+      "critical_daylength": "15:41",
+      "fbd_value": null,
+      "standard_heading": "08-21",
+      "fbd_note": "논문에서 14:30 일장 시험 중단, 화아분화 값 미제시 — 생태형 평균 사용"
+    }
+  ]
+}

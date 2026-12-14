@@ -1,0 +1,1 @@
+export const CHAT_QUERY_MAX_LENGTH = 8_000

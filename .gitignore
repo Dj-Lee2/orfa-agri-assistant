@@ -1,0 +1,57 @@
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+__pycache__/
+*.pyc
+data/pdfs/
+data/notes/
+data/*.json
+data/*.md
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+.claude/
+
+# 로컬 원본 데이터 (DB에 이미 임포트 완료)
+/*.csv
+/*.hwpx
+/*.txt
+data/ocr_cache/
+reembed_*.log
+ocr_run*.log
+ocr_load*.log
+
+# 에이전트/도구 로컬 디렉토리
+.agents/
+.codex/
+.opencode/
+.omd/
+*.bak
+backend/data/organic_materials_snapshot.json
+
+# 개인정보(실명·메일·연락처)를 담은 메모는 저장소에 넣지 않는다. 메일 주소 자체는 여기 적지 않는다(이 파일은 공개본에도 나간다).
+# 커밋 내용·작성자·메시지의 개인정보 검사는 서버 공통 갈고리(~/.config/git/hooks)가 한다
+*.private
+*.private.*
+private/
+*개인정보*
+*연락처*
+
+# Evaluation framework local trace/cache; canonical JSON scores are tracked.
+.deepeval/
+tests/eval/rag_quality/results/*/answers-early.json
+
+# Public snapshot: never stage runtime data and credentials
+*.sqlite*
+*.db
+/logs/
+logs/
+/private/
+/data/
+/frontend/dist/
