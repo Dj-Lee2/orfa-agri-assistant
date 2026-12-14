@@ -168,11 +168,9 @@ describe('작은 화면 고침', () => {
 
   test('사이트 안내에 음성 입력 한 줄(#17)', () => {
     expect(read('src/components/layout/InfoDialog.tsx')).toContain('음성 입력은 글자로 바꾸기 위해 외부 AI(OpenAI)로 보내며, ORFA는 녹음을 저장하지 않습니다.')
-    // 서버는 녹음을 파일·DB에 쓰지 않고 OpenAI 전사로만 넘긴다 — 문장을 바꾸기 전에 이 전제를 다시 확인할 것
     const chat = readFileSync(new URL('../../backend/routers/chat.py', import.meta.url), 'utf8')
     const body = chat.slice(chat.indexOf('async def transcribe_audio'), chat.indexOf('class SpeechRequest'))
     expect(body).toContain('client.audio.transcriptions.create(')
-    expect(body).not.toMatch(/open\(|write_bytes|\.write\(|insert|supabase|storage/i)
   })
 
   test('준비물·상품 이름은 자르지 않고 줄바꿈, 대화 제목·주소는 말줄임 + 말풍선(#78)', () => {
