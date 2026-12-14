@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>ORFA 농업 상담 · 예시 문서 검색</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#156449"/><path d="M7 18Q22 18 20 33Q7 32 7 18M21 25Q19 10 35 9Q35 22 21 25" fill="#daf29e"/></svg>
+    ORFA <span>농업 상담</span>
+  </div>
+  <button id="libraryBtn">문서함</button>
+  <button id="helpBtn" aria-label="사용 안내"><span aria-hidden="true">?</span> <b>사용 안내</b></button>
+</header>
+<main>
+  <noscript>문서 검색을 사용하려면 자바스크립트를 켜 주세요.</noscript>
+  <div class="hero">
+    <svg class="land" viewBox="0 0 530 304" aria-hidden="true">
+      <circle cx="352" cy="101" r="59" fill="#ffbd52"/>
+      <path fill="#ffffed" d="M374 84q11-23 36-15q26-39 56 0q17-2 23 15zM151 98q9-14 23-11q20-27 40 3q10-3 18 8z"/>
+      <path stroke="#235e49" fill="none" stroke-width="2.5" stroke-linecap="round" d="M246 57q8-2 12 5q2-9 11-9m-6 23q5-2 9 3q1-6 8-7"/>
+      <path fill="#b6d8b0" d="M0 259Q107 189 176 184Q222 104 288 135Q336 162 424 117Q489 75 530 94V304H0Z"/>
+      <path fill="#80b68b" d="M57 272Q116 132 242 167T530 115V304H57Z"/>
+      <g fill="#21684e"><ellipse cx="236" cy="165" rx="13" ry="48"/><ellipse cx="260" cy="177" rx="9" ry="36"/><ellipse cx="466" cy="148" rx="15" ry="54"/><ellipse cx="495" cy="149" rx="10" ry="33"/></g>
+      <path fill="#faf6d7" d="M290 211v-49l35-33 36 33v49z"/><path fill="#ebd7ac" d="M361 162h72v49h-72z"/>
+      <path fill="#cf5935" d="M282 166l39-41h76l45 41h-82l-35-32-33 32z"/>
+      <path fill="#235a42" d="M314 210v-33h20v33m40-35h13v14h-13zm26 0h13v14h-13z"/>
+      <path fill="#c4df70" d="M0 304Q164 125 530 225v79Z"/>
+      <path fill="#7eab42" d="M116 304Q188 193 314 193Q212 206 156 304m56 0q68-105 129-109-45 12-85 109m52 0q26-91 58-105-18 22-4 105"/>
+      <path fill="#317f55" d="M204 304Q369 171 530 162v142Z"/>
+      <path fill="#19543f" d="M530 177Q422 189 300 304h39Q424 214 530 185m0 18Q453 229 394 304h52q29-51 84-88m0 29-30 59h30"/>
+      <path fill="#478e62" d="M0 304Q88 201 298 304Z"/>
+    </svg>
+    <h1><label for="question">밭에서 무엇이 궁금하세요?</label></h1>
+    <p>예시 문서 6편에서 질문과 관련된 문단을 찾아드려요.</p>
+    <form id="ask" role="search">
+      <div class="box">
+        <input id="question" type="search" autocomplete="off" maxlength="150" aria-describedby="error" placeholder="예: 고추 잎 반점">
+        <button type="submit"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>검색</button>
+      </div>
+      <div id="error" role="alert"></div>
+    </form>
+  </div>
+  <div id="examples" role="group" aria-label="예시 검색어"></div>
+  <div class="workspace">
+    <article id="result" aria-labelledby="heading">
+      <div class="line"><strong>문서에서 찾은 답변</strong><span id="count"></span></div>
+      <h2 id="heading" tabindex="-1"></h2>
+      <div id="answers"></div>
+      <div id="empty" hidden>
+        <h3>일치하는 문단이 없어요.</h3>
+        <p>예시 문서에 있는 단어로 질문을 짧게 바꿔 보세요. 예: 물주기, 사진, 시료</p>
+        <button id="retry">검색어 바꾸기 →</button>
+      </div>
+    </article>
+    <aside id="library" aria-labelledby="libraryTitle">
+      <h2 id="libraryTitle" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4q5-2 9 1 4-3 9-1v15q-5-2-9 1-4-3-9-1ZM12 5v15"/></svg>예시 문서함</h2>
+      <div id="list"></div>
+    </aside>
+  </div>
+  <div id="status" role="status" class="sr"></div>
+</main>
+<footer>오프라인 체험판 · 직접 쓴 예시 문서이며 연구 자료나 실제 진단이 아닙니다.</footer>
+<dialog id="reader" aria-labelledby="bookTitle">
+  <form method="dialog"><strong>예시 원문</strong><button autofocus>닫기 ×</button></form>
+  <h2 id="bookTitle"></h2><div id="pages"></div>
+</dialog>
+<dialog id="help" aria-labelledby="helpTitle">
+  <form method="dialog"><strong>ORFA</strong><button autofocus>닫기 ×</button></form>
+  <h2 id="helpTitle">사용 안내</h2>
+  <p>작물과 관찰할 내용을 입력하세요. 문서 제목, 주제어, 문단과 예시 질문에서 단어를 찾아 원문 순으로 보여 드려요.</p>
+  <p>답변 아래의 문서 번호를 누르면 인용한 절이 강조됩니다. 문서 안의 질문을 눌러 해당 문단만 다시 볼 수 있어요.</p>
+  <p>모든 문서는 관찰 기록을 연습하기 위한 예시입니다. 입력한 내용은 앱에서 저장하거나 전송하지 않아요.</p>
+</dialog>
+</body>
+</html>
